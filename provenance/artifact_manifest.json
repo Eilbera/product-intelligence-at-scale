@@ -1,0 +1,219 @@
+[
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/worker.py",
+    "bytes": 7777,
+    "sha256": "e955d93c8a9fdea48403e3cbd73df8b5d35e2fa9be30aa6f38aaa07c1194d081",
+    "published_sha256": "e955d93c8a9fdea48403e3cbd73df8b5d35e2fa9be30aa6f38aaa07c1194d081",
+    "original_publication_path": "server-artifacts/spark5/worker.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/routing_v8.py",
+    "bytes": 4527,
+    "sha256": "1657b1214cd87da265436b4680e3fb3be002257b9516a04f57509dc925695cd0",
+    "published_sha256": "1657b1214cd87da265436b4680e3fb3be002257b9516a04f57509dc925695cd0",
+    "original_publication_path": "server-artifacts/spark5/routing_v8.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/fused_norm.py",
+    "bytes": 2093,
+    "sha256": "1a418657ebea5c1bdcc6dab8f554e6fac7b5ba58b9de9211876a0da8271f45fe",
+    "published_sha256": "1a418657ebea5c1bdcc6dab8f554e6fac7b5ba58b9de9211876a0da8271f45fe",
+    "original_publication_path": "server-artifacts/spark5/fused_norm.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/checkpoint_loader.py",
+    "bytes": 3675,
+    "sha256": "a8e3b4a996c3d66ac8681538c65ed413bea5909d34dd80dc97e5db51dd681cca",
+    "published_sha256": "a8e3b4a996c3d66ac8681538c65ed413bea5909d34dd80dc97e5db51dd681cca",
+    "original_publication_path": "server-artifacts/spark5/checkpoint_loader.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/answer_head.py",
+    "bytes": 1879,
+    "sha256": "bfcc0fb95ce6d9499bb8a9f1b8462185267e40d4725f6cb31ba1f1ff1efb0ad5",
+    "published_sha256": "bfcc0fb95ce6d9499bb8a9f1b8462185267e40d4725f6cb31ba1f1ff1efb0ad5",
+    "original_publication_path": "server-artifacts/spark5/answer_head.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/initialize.py",
+    "bytes": 1675,
+    "sha256": "b90ce2f462954e9c45435c612981f6fa24ddb471c20ca6da2293ac615d089186",
+    "published_sha256": "b90ce2f462954e9c45435c612981f6fa24ddb471c20ca6da2293ac615d089186",
+    "original_publication_path": "server-artifacts/spark5/initialize.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/brand_matching/supervisor.py",
+    "bytes": 1858,
+    "sha256": "4b370df4e557f592c9308149e34e7328a13b0eac19eceefd98d3d219773cfada",
+    "published_sha256": "4b370df4e557f592c9308149e34e7328a13b0eac19eceefd98d3d219773cfada",
+    "original_publication_path": "server-artifacts/spark5/supervisor.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/distributed_processing/offload-worker.py",
+    "bytes": 2379,
+    "sha256": "8b16bde9976f404e258e8f586adbb9afef63cc1e58c45a519597dfba7a1a5025",
+    "published_sha256": "8b16bde9976f404e258e8f586adbb9afef63cc1e58c45a519597dfba7a1a5025",
+    "original_publication_path": "server-artifacts/spark5/offload-worker.py"
+  },
+  {
+    "host": "spark5",
+    "file": "pipeline/distributed_processing/offload-supervisor.py",
+    "bytes": 1866,
+    "sha256": "55447208dce27df9e08676fd3c032da27e3b8b3f0c0ace0a018bdd17a7649d30",
+    "published_sha256": "55447208dce27df9e08676fd3c032da27e3b8b3f0c0ace0a018bdd17a7649d30",
+    "original_publication_path": "server-artifacts/spark5/offload-supervisor.py"
+  },
+  {
+    "host": "spark5",
+    "file": "provenance/brand_matching/manifest.json",
+    "bytes": 1805,
+    "sha256": "50f17e9574dd0060c03bc5013dce595e3c24558caa757aba282293b894c3ca8e",
+    "published_sha256": "50f17e9574dd0060c03bc5013dce595e3c24558caa757aba282293b894c3ca8e",
+    "original_publication_path": "server-artifacts/spark5/manifest.json"
+  },
+  {
+    "host": "spark5",
+    "file": "provenance/brand_matching/selection-summary.json",
+    "bytes": 6538,
+    "sha256": "6793083bd9259a9a7415db1ad4d06eafb6b6e02b8103926559ef919b2e102319",
+    "published_sha256": "6793083bd9259a9a7415db1ad4d06eafb6b6e02b8103926559ef919b2e102319",
+    "original_publication_path": "server-artifacts/spark5/selection-summary.json"
+  },
+  {
+    "host": "spark5",
+    "file": "provenance/brand_matching/complete.json",
+    "bytes": 207,
+    "sha256": "c2e04c0a2f36bfd7ebc21a27eb6de25a68f174fdb03b29edf74fae41d6ed8107",
+    "published_sha256": "c2e04c0a2f36bfd7ebc21a27eb6de25a68f174fdb03b29edf74fae41d6ed8107",
+    "original_publication_path": "server-artifacts/spark5/complete.json"
+  },
+  {
+    "host": "spark6",
+    "file": "pipeline/sentiment/worker.py",
+    "bytes": 6730,
+    "sha256": "5cad2268ee41439898021a0ee08d17ee5a2a4c178f4b3bbb55bf81b21f0bcca9",
+    "published_sha256": "b8b9cae2f268cbc1fdfe60b28c7090be83d841d7c2aa8e175f091ea3a9275a2e",
+    "publication_change": "Removed one literal historical pilot comment ID; production full-mode logic unchanged.",
+    "original_publication_path": "server-artifacts/spark6/worker.py"
+  },
+  {
+    "host": "spark6",
+    "file": "pipeline/sentiment/supervisor.py",
+    "bytes": 257,
+    "sha256": "a7fa4eae44790715746c8599b38183e9d5e93039bfdbc11db1698a0158ee5dc3",
+    "published_sha256": "a7fa4eae44790715746c8599b38183e9d5e93039bfdbc11db1698a0158ee5dc3",
+    "original_publication_path": "server-artifacts/spark6/supervisor.py"
+  },
+  {
+    "host": "spark6",
+    "file": "pipeline/sentiment/rubric.json",
+    "bytes": 1972,
+    "sha256": "8cc9f76a67e239a73475d6c44c7e3b69e528af83d705e20024bd7ecf297a8fa7",
+    "published_sha256": "8cc9f76a67e239a73475d6c44c7e3b69e528af83d705e20024bd7ecf297a8fa7",
+    "original_publication_path": "server-artifacts/spark6/rubric.json"
+  },
+  {
+    "host": "spark6",
+    "file": "pipeline/sentiment/fused_norm.py",
+    "bytes": 2093,
+    "sha256": "1a418657ebea5c1bdcc6dab8f554e6fac7b5ba58b9de9211876a0da8271f45fe",
+    "published_sha256": "1a418657ebea5c1bdcc6dab8f554e6fac7b5ba58b9de9211876a0da8271f45fe",
+    "original_publication_path": "server-artifacts/spark6/fused_norm.py"
+  },
+  {
+    "host": "spark6",
+    "file": "pipeline/sentiment/checkpoint_loader.py",
+    "bytes": 3675,
+    "sha256": "a8e3b4a996c3d66ac8681538c65ed413bea5909d34dd80dc97e5db51dd681cca",
+    "published_sha256": "a8e3b4a996c3d66ac8681538c65ed413bea5909d34dd80dc97e5db51dd681cca",
+    "original_publication_path": "server-artifacts/spark6/checkpoint_loader.py"
+  },
+  {
+    "host": "spark6",
+    "file": "provenance/sentiment/deployment.json",
+    "bytes": 319,
+    "sha256": "4f3511cbb71d590b5a9f9fb16c3fdb4225314fbb6817e282d91f2ea5c7ce3073",
+    "published_sha256": "4f3511cbb71d590b5a9f9fb16c3fdb4225314fbb6817e282d91f2ea5c7ce3073",
+    "original_publication_path": "server-artifacts/spark6/deployment.json"
+  },
+  {
+    "host": "spark6",
+    "file": "provenance/sentiment/ownership-v7-deployment.json",
+    "bytes": 949,
+    "sha256": "f4b7036e0382b468c019267cef26c3e87d60fb67c9d3d225eb9b44257ee069eb",
+    "published_sha256": "f4b7036e0382b468c019267cef26c3e87d60fb67c9d3d225eb9b44257ee069eb",
+    "original_publication_path": "server-artifacts/spark6/ownership-v7-deployment.json"
+  },
+  {
+    "host": "spark6",
+    "file": "provenance/sentiment/ownership-v7-recovery.json",
+    "bytes": 506,
+    "sha256": "0f3134cf45269cad554f2d51a08a57d419ef857f7968718f7218b083b7c520c5",
+    "published_sha256": "0f3134cf45269cad554f2d51a08a57d419ef857f7968718f7218b083b7c520c5",
+    "original_publication_path": "server-artifacts/spark6/ownership-v7-recovery.json"
+  },
+  {
+    "host": "spark6",
+    "file": "provenance/sentiment/ownership-v7-backfill-verified.json",
+    "bytes": 1021,
+    "sha256": "4992257ea90af986dd7c04fce50f047eeaa0f675d2fac175c94492db3aa2a481",
+    "published_sha256": "4992257ea90af986dd7c04fce50f047eeaa0f675d2fac175c94492db3aa2a481",
+    "original_publication_path": "server-artifacts/spark6/ownership-v7-backfill-verified.json"
+  },
+  {
+    "host": "spark6-reporting",
+    "file": "pipeline/reporting/report.py",
+    "bytes": 3347,
+    "sha256": "33c2a1df1d0dec9700669a1a3d2342891efd4ce4d3c53d39c87ae9a9a29d7303",
+    "published_sha256": "33c2a1df1d0dec9700669a1a3d2342891efd4ce4d3c53d39c87ae9a9a29d7303",
+    "original_publication_path": "server-artifacts/spark6-reporting/report.py"
+  },
+  {
+    "host": "spark5",
+    "file": "catalog/catalog.json",
+    "bytes": 5820493,
+    "sha256": "b43667f4751e3439ec9159e25cb66e973fe34f79e14b99005f0857bd9ea8df93",
+    "published_sha256": "b43667f4751e3439ec9159e25cb66e973fe34f79e14b99005f0857bd9ea8df93",
+    "original_publication_path": "server-artifacts/spark5/catalog.json"
+  },
+  {
+    "host": "spark6-brand-offload",
+    "file": "pipeline/distributed_processing/rebalance-worker.py",
+    "bytes": 1115,
+    "sha256": "86a37a3249c6d0659748ab7d8e05d3cd727517db95e12db3cf21f54fbf0fc59a",
+    "published_sha256": "86a37a3249c6d0659748ab7d8e05d3cd727517db95e12db3cf21f54fbf0fc59a",
+    "original_publication_path": "server-artifacts/spark6-brand-offload/rebalance-worker.py"
+  },
+  {
+    "host": "spark6-brand-offload",
+    "file": "pipeline/distributed_processing/scheduler.py",
+    "bytes": 1794,
+    "sha256": "102a979b265d33636bd2f2feabc26f7aa8aff8fd386d92bc9a96f94949f8327e",
+    "published_sha256": "102a979b265d33636bd2f2feabc26f7aa8aff8fd386d92bc9a96f94949f8327e",
+    "original_publication_path": "server-artifacts/spark6-brand-offload/scheduler.py"
+  },
+  {
+    "host": "spark6-brand-offload",
+    "file": "pipeline/distributed_processing/export.py",
+    "bytes": 640,
+    "sha256": "6a1d11c5eb7ccf218b8918a33e5551f667886df985a01b1fbb163f5f8e8b30f3",
+    "published_sha256": "6a1d11c5eb7ccf218b8918a33e5551f667886df985a01b1fbb163f5f8e8b30f3",
+    "original_publication_path": "server-artifacts/spark6-brand-offload/export.py"
+  },
+  {
+    "host": "spark6-brand-offload",
+    "file": "pipeline/distributed_processing/importer.py",
+    "bytes": 2979,
+    "sha256": "35906848c2f8a9f0c0a290d56377e2241d66662f2850e84d617c1327a475a0fd",
+    "published_sha256": "35906848c2f8a9f0c0a290d56377e2241d66662f2850e84d617c1327a475a0fd",
+    "original_publication_path": "server-artifacts/spark6-brand-offload/importer.py"
+  }
+]

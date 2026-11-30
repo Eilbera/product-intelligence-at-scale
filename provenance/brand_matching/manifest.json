@@ -1,0 +1,34 @@
+{
+  "frozen_files": {
+    "catalog.json": "b43667f4751e3439ec9159e25cb66e973fe34f79e14b99005f0857bd9ea8df93",
+    "selected-ids.json": "c4e6d630fce0166d3190c76e7f978924b3fe012f55def14e6e4a479f019dba0f",
+    "selection-summary.json": "6793083bd9259a9a7415db1ad4d06eafb6b6e02b8103926559ef919b2e102319",
+    "worker.py": "e955d93c8a9fdea48403e3cbd73df8b5d35e2fa9be30aa6f38aaa07c1194d081",
+    "supervisor.py": "4b370df4e557f592c9308149e34e7328a13b0eac19eceefd98d3d219773cfada",
+    "initialize.py": "b90ce2f462954e9c45435c612981f6fa24ddb471c20ca6da2293ac615d089186",
+    "routing_v8.py": "1657b1214cd87da265436b4680e3fb3be002257b9516a04f57509dc925695cd0",
+    "fused_norm.py": "1a418657ebea5c1bdcc6dab8f554e6fac7b5ba58b9de9211876a0da8271f45fe",
+    "checkpoint_loader.py": "a8e3b4a996c3d66ac8681538c65ed413bea5909d34dd80dc97e5db51dd681cca",
+    "answer_head.py": "bfcc0fb95ce6d9499bb8a9f1b8462185267e40d4725f6cb31ba1f1ff1efb0ad5"
+  },
+  "batch_size": 48,
+  "model": "Code4me2/elephant-1-NVFP4-MLP",
+  "scope": "60-category brand identification; v8 routing, fused RMSNorm, published NVFP4 MLP/BF16 batch48; no sentiment",
+  "optimization": {
+    "version": "v8",
+    "authorized": "2026-11-25 user: Implement optimized version",
+    "screened_out_is_model_no": false,
+    "benchmark": "under-week-v8-validation-retry",
+    "prior_predictions_preserved": true
+  },
+  "checkpoint_revision": "49a6902e10b2ce8c020ff5606939d1b864ad92ce",
+  "precision_authorization": "2026-11-25 user: Okay switch to this in production",
+  "output_head": {
+    "dtype": "bfloat16",
+    "rows": 3,
+    "allowed_token_mass_diagnostic": "unavailable",
+    "authorization": "2026-11-25 user requested BF16 and answer-letter-only scoring",
+    "benchmark": "answer-head-optimization-r2",
+    "previous_predictions_preserved": true
+  }
+}

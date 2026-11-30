@@ -1,0 +1,310 @@
+{
+  "categories": 60,
+  "category_comment_pairs": 738790,
+  "unique_comments": 532644,
+  "brand_decisions_expected": 24185407,
+  "per_category": {
+    "item_02": {
+      "category": "Bottle warmer",
+      "comments": 3805,
+      "brands": 10
+    },
+    "item_03": {
+      "category": "Formula",
+      "comments": 71574,
+      "brands": 18
+    },
+    "item_04": {
+      "category": "Bottles + nipples",
+      "comments": 80879,
+      "brands": 27
+    },
+    "item_05": {
+      "category": "Bottle brush",
+      "comments": 413,
+      "brands": 12
+    },
+    "item_07": {
+      "category": "Breast pump",
+      "comments": 47148,
+      "brands": 21
+    },
+    "item_08": {
+      "category": "Milk bags",
+      "comments": 755,
+      "brands": 14
+    },
+    "item_09": {
+      "category": "Nursing pads",
+      "comments": 947,
+      "brands": 16
+    },
+    "item_10": {
+      "category": "Nipple cream",
+      "comments": 1304,
+      "brands": 16
+    },
+    "item_11": {
+      "category": "Bibs",
+      "comments": 4060,
+      "brands": 46
+    },
+    "item_12": {
+      "category": "Burp cloths",
+      "comments": 4507,
+      "brands": 21
+    },
+    "item_13": {
+      "category": "Feeding pillow",
+      "comments": 3526,
+      "brands": 16
+    },
+    "item_14": {
+      "category": "Toys",
+      "comments": 35493,
+      "brands": 120
+    },
+    "item_15": {
+      "category": "Stroller toys",
+      "comments": 287,
+      "brands": 15
+    },
+    "item_16": {
+      "category": "Toy storage",
+      "comments": 574,
+      "brands": 11
+    },
+    "item_17": {
+      "category": "Play mat / gym",
+      "comments": 8362,
+      "brands": 46
+    },
+    "item_18": {
+      "category": "Teethers",
+      "comments": 5409,
+      "brands": 55
+    },
+    "item_19": {
+      "category": "Board books",
+      "comments": 2553,
+      "brands": 35
+    },
+    "item_21": {
+      "category": "Lamp",
+      "comments": 1990,
+      "brands": 18
+    },
+    "item_22": {
+      "category": "Bassinet",
+      "comments": 47895,
+      "brands": 29
+    },
+    "item_23": {
+      "category": "Crib",
+      "comments": 66185,
+      "brands": 28
+    },
+    "item_24": {
+      "category": "Mattress",
+      "comments": 8905,
+      "brands": 26
+    },
+    "item_25": {
+      "category": "Fitted sheets",
+      "comments": 2124,
+      "brands": 45
+    },
+    "item_26": {
+      "category": "Monitor",
+      "comments": 22394,
+      "brands": 29
+    },
+    "item_27": {
+      "category": "Dresser",
+      "comments": 1398,
+      "brands": 18
+    },
+    "item_28": {
+      "category": "Changing pad",
+      "comments": 4899,
+      "brands": 40
+    },
+    "item_29": {
+      "category": "Changing table",
+      "comments": 7964,
+      "brands": 10
+    },
+    "item_30": {
+      "category": "Diaper pail",
+      "comments": 3139,
+      "brands": 9
+    },
+    "item_31": {
+      "category": "Nursing Chair",
+      "comments": 3034,
+      "brands": 24
+    },
+    "item_32": {
+      "category": "Unscented wipes",
+      "comments": 1178,
+      "brands": 18
+    },
+    "item_33": {
+      "category": "Diaper cream",
+      "comments": 9029,
+      "brands": 27
+    },
+    "item_34": {
+      "category": "Disposable newborn diapers",
+      "comments": 19781,
+      "brands": 21
+    },
+    "item_35": {
+      "category": "Diaper bag",
+      "comments": 6178,
+      "brands": 45
+    },
+    "item_36": {
+      "category": "Shampoo / body wash",
+      "comments": 2621,
+      "brands": 33
+    },
+    "item_37": {
+      "category": "Lotion",
+      "comments": 5327,
+      "brands": 31
+    },
+    "item_38": {
+      "category": "Infant tub",
+      "comments": 3236,
+      "brands": 13
+    },
+    "item_39": {
+      "category": "Hooded towels",
+      "comments": 299,
+      "brands": 24
+    },
+    "item_40": {
+      "category": "Washcloths",
+      "comments": 3065,
+      "brands": 22
+    },
+    "item_41": {
+      "category": "Bodysuits/ onesies",
+      "comments": 14417,
+      "brands": 23
+    },
+    "item_42": {
+      "category": "One-piece pajamas",
+      "comments": 15106,
+      "brands": 28
+    },
+    "item_43": {
+      "category": "Rompers / outfits",
+      "comments": 8277,
+      "brands": 28
+    },
+    "item_44": {
+      "category": "Sweaters / jackets",
+      "comments": 3077,
+      "brands": 25
+    },
+    "item_45": {
+      "category": "Socks / booties",
+      "comments": 8476,
+      "brands": 29
+    },
+    "item_46": {
+      "category": "Mittens / scratch mittens",
+      "comments": 1639,
+      "brands": 16
+    },
+    "item_47": {
+      "category": "Swaddles",
+      "comments": 27556,
+      "brands": 54
+    },
+    "item_49": {
+      "category": "Winter hat",
+      "comments": 1097,
+      "brands": 24
+    },
+    "item_50": {
+      "category": "Newborn hat",
+      "comments": 3101,
+      "brands": 8
+    },
+    "item_51": {
+      "category": "Summer hat",
+      "comments": 1096,
+      "brands": 19
+    },
+    "item_52": {
+      "category": "Shirt",
+      "comments": 6044,
+      "brands": 18
+    },
+    "item_53": {
+      "category": "Pants",
+      "comments": 6427,
+      "brands": 17
+    },
+    "item_56": {
+      "category": "Nail clippers / file",
+      "comments": 3747,
+      "brands": 6
+    },
+    "item_57": {
+      "category": "Thermometer",
+      "comments": 2126,
+      "brands": 8
+    },
+    "item_60": {
+      "category": "Cradle-cap brush",
+      "comments": 353,
+      "brands": 8
+    },
+    "item_61": {
+      "category": "Pacifiers",
+      "comments": 26615,
+      "brands": 23
+    },
+    "item_62": {
+      "category": "Toothbrush",
+      "comments": 1846,
+      "brands": 18
+    },
+    "item_63": {
+      "category": "Infant acetaminophen",
+      "comments": 9341,
+      "brands": 6
+    },
+    "item_64": {
+      "category": "Nasal saline",
+      "comments": 2979,
+      "brands": 6
+    },
+    "item_65": {
+      "category": "Infant / convertible car seat",
+      "comments": 29410,
+      "brands": 29
+    },
+    "item_66": {
+      "category": "Stroller",
+      "comments": 42101,
+      "brands": 54
+    },
+    "item_67": {
+      "category": "Carrier",
+      "comments": 15907,
+      "brands": 55
+    },
+    "item_68": {
+      "category": "Swing / bouncer",
+      "comments": 15815,
+      "brands": 25
+    }
+  },
+  "original_export_sha256": "bbfa2a09e2faeef743996536d1b1507b0b8ac33ea73d6f6378f5203cb5b27d00",
+  "scope": "All prior type-confirmed comments for the selected 60 categories. Every catalog brand assessed for its category. Brand-only contextual identification, no sentiment or exact-model extraction. Sterilizers excluded."
+}

@@ -1,0 +1,17 @@
+# Publish aggregates only. Do not add raw server evidence.
+*.sqlite
+*.sqlite-*
+*.db
+*.jsonl
+*-raw.json
+*-judgments.json
+accepted.jsonl
+context*
+queue*
+*.pem
+*.key
+.env*
+.ssh/
+node_modules/
+~$*
+.DS_Store

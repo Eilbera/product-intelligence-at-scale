@@ -1,0 +1,23 @@
+{
+  "checked_at": 1795717295.7806993,
+  "progress": {
+    "stage": "running",
+    "mode": "full",
+    "total": 30746,
+    "completed": 17870,
+    "updated": 1795717295.5772212,
+    "last_seconds": 0.210640256293118
+  },
+  "revised_neutrals": 150,
+  "revision_labels": {
+    "negative": 6,
+    "neutral": 36,
+    "positive": 107,
+    "unclear": 1
+  },
+  "changed_or_missing_original_rows": 0,
+  "invalid_override_rows": 0,
+  "effective_count": 30616,
+  "original_and_new_base_rows": 30616,
+  "error": null
+}

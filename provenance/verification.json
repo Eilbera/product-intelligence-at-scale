@@ -1,0 +1,156 @@
+{
+  "brand": {
+    "verified_at": 1795919867.2992916,
+    "pairs": 738790,
+    "unique_comments": 532644,
+    "actual": 5264059,
+    "screened": 18921348,
+    "accounted": 24185407,
+    "labels": {
+      "no": 5132418,
+      "unclear": 7733,
+      "yes": 123908
+    },
+    "catalog_sets_complete_disjoint": true,
+    "export_unique_exact_selection": true,
+    "finished_exact_selection": true,
+    "frozen_hashes": {
+      "catalog.json": true,
+      "selected-ids.json": true,
+      "selection-summary.json": true,
+      "worker.py": true,
+      "supervisor.py": true,
+      "initialize.py": true,
+      "routing_v8.py": true,
+      "fused_norm.py": true,
+      "checkpoint_loader.py": true,
+      "answer_head.py": true
+    },
+    "shard_imported_pairs": 60000,
+    "shard_decision_digest": {
+      "rows": 398611,
+      "sha256": "c818587b8a09608876985ef54e570baed9284d1f2780f664911ccb90cd400f89"
+    },
+    "shard_screened_digest": {
+      "rows": 2730146,
+      "sha256": "c5d75a304034dfd3481a0283f5793a9c56305e311979f17941fbfb343dde5325"
+    },
+    "timing": [
+      1795455764.7070146,
+      1795919601.2767882
+    ],
+    "cohorts": [
+      [
+        "historical_BF16",
+        "no",
+        1490865
+      ],
+      [
+        "historical_BF16",
+        "unclear",
+        3980
+      ],
+      [
+        "historical_BF16",
+        "yes",
+        9267
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48",
+        "no",
+        122236
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48",
+        "yes",
+        3974
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48",
+        "unclear",
+        91
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48-bf16-3slot",
+        "no",
+        3519317
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48-bf16-3slot",
+        "yes",
+        110667
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-v8-fused-b48-bf16-3slot",
+        "unclear",
+        3662
+      ]
+    ],
+    "errors": {
+      "error.json": null,
+      "worker-error.json": null
+    },
+    "shard_import_equality_verified": true,
+    "shard_completion_verified": 60000,
+    "elapsed_first_to_last_finished_hours": 128.84349160379833
+  },
+  "sentiment": {
+    "verified_at": 1795923077.980155,
+    "results": 123908,
+    "distinct_comments": 90682,
+    "exact_source_keys": true,
+    "unique_keys": true,
+    "key_sha256": "13407d9ec0cbaa362bc3543742e14b38bc66e8cf5ba71c19fcd08177ffc54538",
+    "snapshot_exact": true,
+    "frozen_hashes": {
+      "worker.py": "5cad2268ee41439898021a0ee08d17ee5a2a4c178f4b3bbb55bf81b21f0bcca9",
+      "rubric.json": "8cc9f76a67e239a73475d6c44c7e3b69e528af83d705e20024bd7ecf297a8fa7"
+    },
+    "labels": {
+      "mixed": 2564,
+      "negative": 17131,
+      "neutral": 17185,
+      "positive": 86371,
+      "unclear": 657
+    },
+    "timing": [
+      1795709718.5283184,
+      1795920583.4231906
+    ],
+    "cohort_counts": [
+      [
+        "published-nvfp4-mlp-49a6902-fused-bf16-fullhead-sentiment-v6-supplied-match-no-gate",
+        17717
+      ],
+      [
+        "published-nvfp4-mlp-49a6902-ownership-production-v7-fullhead",
+        106191
+      ]
+    ],
+    "revision_transitions": {
+      "mixed": 6,
+      "negative": 584,
+      "neutral": 3679,
+      "positive": 8529,
+      "unclear": 101
+    },
+    "final_audit": {
+      "reviewed": 8,
+      "supported": 2,
+      "questionable": 0,
+      "incorrect": 2,
+      "upstream_ambiguity": 4,
+      "cohort": "ownership-v7",
+      "limitations": "Previously unaudited targeted cases, not corpus accuracy; upstream mismatches reported separately; original predictions preserved."
+    },
+    "error": null
+  },
+  "brand_audit_cumulative": {
+    "audited_pairs": 7584,
+    "supported": 2903,
+    "questionable": 223,
+    "incorrect": 438,
+    "definite_missed_catalog_identities": 353
+  },
+  "limitations": "Sequential stratified samples are not corpus accuracy or recall; final batch post-head NVFP4; all-screened pairs excluded; medical claims not assessed."
+}

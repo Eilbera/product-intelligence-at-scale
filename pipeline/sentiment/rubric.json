@@ -1,0 +1,31 @@
+{
+  "version": "sentiment-v7-ownership-positive",
+  "target_host": "baby@100.120.52.10",
+  "source_host": "baby@100.93.29.52",
+  "source_database": "/home/baby/elephant-category-pilot/category-brands-60-20261123/queue.sqlite",
+  "unit": [
+    "source_run",
+    "comment_id",
+    "type_id",
+    "brand"
+  ],
+  "scope": "All accepted yes brand predictions on finished category-comment pairs in the authorized60-category run; ingest additional finished matches idempotently as source advances. Do not expand to other source runs.",
+  "labels": {
+    "positive": "The target author reports owning or using this brand in this category, or praises or recommends it, without expressing dissatisfaction.",
+    "negative": "The target author reports problems, rejects the product, or expresses dissatisfaction. Ownership or use does not override criticism.",
+    "mixed": "The target author expresses both praise and criticism. Ownership alone does not count as praise when criticism is present.",
+    "neutral": "Only a question, general fact, hypothetical purchase, or another person's use is mentioned, without the target author's ownership/use or evaluation.",
+    "unclear": "There is not enough information to determine sentiment toward this specific brand and category."
+  },
+  "context_rules": [
+    "Trust upstream brand/category assignment; classify sentiment only.",
+    "Do not inherit sentiment from parent or another brand."
+  ],
+  "pilot": "32-neutral ownership pilot preserved separately; user explicitly authorized production after reviewing limitations.",
+  "report": "Report sentiment-only pilot quality separately from known upstream mismatch stress cases.",
+  "state": "PRODUCTION",
+  "blockers": [],
+  "production_changed": true,
+  "connectivity": "SSH key authentication verified; host spark-6 NVIDIA GB10; no GPU compute processes listed.",
+  "transfer_policy": "User requires server-to-server only. Do not copy raw comments/context into local workspace."
+}

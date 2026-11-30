@@ -1,0 +1,8 @@
+{
+  "user_authorized": "start it asap",
+  "hashes": {
+    "worker.py": "76959c6473dd59b309b3467d07aa943fa213c8e300f36a54b6818840982b96bf",
+    "rubric.json": "9cb86c41560b5d30ccd4757c55e82fdd373c1cb5a488d31d772d513e085eda13",
+    "supervisor.py": "a7fa4eae44790715746c8599b38183e9d5e93039bfdbc11db1698a0158ee5dc3"
+  }
+}

@@ -1,0 +1,3269 @@
+type_id,brand,decision,count
+item_02,Babba,no,3783
+item_02,Baby Brezza,unclear,34
+item_02,Babymoov,no,3777
+item_02,Dr. Brown's,no,3662
+item_02,Kiinde,unclear,55
+item_02,Momcozy,no,3629
+item_02,Philips Avent,no,3657
+item_02,Quark Baby,no,3734
+item_02,Tommee Tippee,no,3704
+item_02,Yoomi,no,3785
+item_02,Baby Brezza,no,3525
+item_02,Kiinde,no,3735
+item_02,Tommee Tippee,unclear,26
+item_02,Dr. Brown's,yes,125
+item_02,Philips Avent,yes,131
+item_02,Momcozy,yes,136
+item_02,Momcozy,unclear,40
+item_02,Philips Avent,unclear,17
+item_02,Quark Baby,unclear,18
+item_02,Baby Brezza,yes,246
+item_02,Yoomi,unclear,20
+item_02,Tommee Tippee,yes,75
+item_02,Babba,unclear,11
+item_02,Babymoov,unclear,15
+item_02,Dr. Brown's,unclear,18
+item_02,Babba,yes,11
+item_02,Kiinde,yes,15
+item_02,Babymoov,yes,13
+item_02,Quark Baby,yes,53
+item_03,Almirón,no,71432
+item_03,Aptamil,no,71164
+item_03,Bellamy's Organic,no,71406
+item_03,Bobbie,no,71192
+item_03,Capricare,no,71503
+item_03,Enfamil,no,69439
+item_03,Fortini,no,71534
+item_03,France Lait,no,71389
+item_03,Gerber,no,71024
+item_03,HiPP,no,71197
+item_03,Kendamil,no,70296
+item_03,Kirkland Signature,no,71091
+item_03,Lactogen,no,71349
+item_03,NIURISS,no,71470
+item_03,Nannycare,no,71402
+item_03,Neocate,no,71190
+item_03,Nutramigen,no,70540
+item_03,Similac,no,69188
+item_03,Enfamil,yes,1645
+item_03,Bobbie,yes,375
+item_03,NIURISS,yes,27
+item_03,Enfamil,unclear,490
+item_03,Similac,unclear,613
+item_03,Gerber,unclear,482
+item_03,Similac,yes,1773
+item_03,Nutramigen,yes,814
+item_03,Kendamil,yes,1209
+item_03,Neocate,yes,229
+item_03,Aptamil,unclear,274
+item_03,Lactogen,unclear,215
+item_03,Aptamil,yes,136
+item_03,France Lait,unclear,159
+item_03,HiPP,unclear,74
+item_03,Nannycare,unclear,160
+item_03,Neocate,unclear,155
+item_03,Nutramigen,unclear,220
+item_03,Kirkland Signature,yes,338
+item_03,Almirón,unclear,73
+item_03,Bellamy's Organic,unclear,132
+item_03,Capricare,unclear,64
+item_03,Fortini,unclear,34
+item_03,Kendamil,unclear,69
+item_03,Kirkland Signature,unclear,145
+item_03,NIURISS,unclear,77
+item_03,Gerber,yes,68
+item_03,HiPP,yes,303
+item_03,Bellamy's Organic,yes,36
+item_03,Almirón,yes,69
+item_03,Bobbie,unclear,7
+item_03,France Lait,yes,26
+item_03,Nannycare,yes,12
+item_03,Lactogen,yes,10
+item_03,Capricare,yes,7
+item_03,Fortini,yes,6
+item_04,BIBS,no,56074
+item_04,Boon,no,15734
+item_04,Comotomo,no,28496
+item_04,Dr. Brown's,no,28814
+item_04,Emulait,no,12900
+item_04,Everyday Baby,no,14621
+item_04,Fraupow,no,17408
+item_04,Haakaa,no,14331
+item_04,Hevea,no,22732
+item_04,Klean Kanteen,no,16261
+item_04,Lansinoh,no,17631
+item_04,Lola & Lykke,no,12265
+item_04,MAM,no,24920
+item_04,Medela,no,15583
+item_04,NUK,no,27617
+item_04,Nuby,no,18914
+item_04,Philips Avent,no,16400
+item_04,Pigeon,no,12709
+item_04,PopYum,no,24145
+item_04,Quark Baby,no,13597
+item_04,Suavinex,no,12962
+item_04,Thyseed,no,15912
+item_04,Tommee Tippee,no,47942
+item_04,Vital Baby,no,14177
+item_04,Yoomi,no,11706
+item_04,b.box,no,13230
+item_04,nfant,no,14714
+item_04,Philips Avent,yes,2844
+item_04,Boon,unclear,12
+item_04,Comotomo,unclear,25
+item_04,MAM,unclear,39
+item_04,Medela,unclear,43
+item_04,NUK,unclear,17
+item_04,Nuby,unclear,12
+item_04,Pigeon,unclear,31
+item_04,PopYum,unclear,22
+item_04,Quark Baby,unclear,10
+item_04,Suavinex,unclear,18
+item_04,Tommee Tippee,unclear,81
+item_04,Vital Baby,unclear,18
+item_04,Dr. Brown's,yes,4475
+item_04,MAM,yes,922
+item_04,Pigeon,yes,693
+item_04,Tommee Tippee,yes,505
+item_04,Haakaa,yes,81
+item_04,NUK,yes,428
+item_04,Nuby,yes,39
+item_04,Lansinoh,yes,1081
+item_04,Boon,yes,216
+item_04,b.box,yes,10
+item_04,Everyday Baby,yes,1
+item_04,Lansinoh,unclear,8
+item_04,Philips Avent,unclear,48
+item_04,Lola & Lykke,unclear,13
+item_04,Yoomi,unclear,7
+item_04,b.box,unclear,12
+item_04,Haakaa,unclear,9
+item_04,BIBS,yes,58
+item_04,Dr. Brown's,unclear,24
+item_04,Emulait,unclear,4
+item_04,Everyday Baby,unclear,9
+item_04,Fraupow,unclear,7
+item_04,Hevea,unclear,15
+item_04,Thyseed,unclear,10
+item_04,nfant,unclear,8
+item_04,Comotomo,yes,323
+item_04,PopYum,yes,19
+item_04,Emulait,yes,57
+item_04,Yoomi,yes,1
+item_04,BIBS,unclear,15
+item_04,Medela,yes,116
+item_04,Suavinex,yes,23
+item_04,Fraupow,yes,2
+item_04,nfant,yes,3
+item_04,Quark Baby,yes,599
+item_04,Thyseed,yes,57
+item_04,Hevea,yes,4
+item_04,Klean Kanteen,yes,3
+item_05,Boon,no,104
+item_05,Dr. Brown's,no,186
+item_05,MR.SIGA,no,131
+item_05,Momcozy,no,305
+item_05,Munchkin,no,89
+item_05,Mushie,no,157
+item_05,OXO Tot,no,103
+item_05,Philips Avent,no,115
+item_05,Tommee Tippee,no,92
+item_05,Ubbi,no,83
+item_05,b.box,no,88
+item_05,ezpz,no,83
+item_05,OXO Tot,unclear,2
+item_05,Dr. Brown's,yes,22
+item_05,Philips Avent,yes,3
+item_05,MR.SIGA,yes,1
+item_05,OXO Tot,yes,14
+item_05,Boon,yes,7
+item_05,Munchkin,yes,4
+item_05,Dr. Brown's,unclear,2
+item_05,Mushie,yes,2
+item_05,Momcozy,yes,13
+item_05,Ubbi,unclear,1
+item_05,Tommee Tippee,yes,1
+item_05,Mushie,unclear,1
+item_07,Haakaa,no,23242
+item_07,Momcozy,no,42295
+item_07,Imani,no,2982
+item_07,Motif,no,3731
+item_07,Spectra,no,10164
+item_07,Philips Avent,no,7422
+item_07,Tommee Tippee,no,5325
+item_07,BabyBuddha,no,18847
+item_07,Spectra,yes,917
+item_07,Medela,no,7287
+item_07,Ameda,no,3043
+item_07,Dr. Brown's,no,3851
+item_07,Elvie,no,2813
+item_07,Figaroo,no,2821
+item_07,Fraupow,no,3236
+item_07,Freemie,no,3053
+item_07,KeaBabies,no,2703
+item_07,Lansinoh,no,7045
+item_07,Lola & Lykke,no,2391
+item_07,Munchkin,no,2554
+item_07,Pumpables,no,2714
+item_07,bbluv,no,4358
+item_07,Medela,yes,444
+item_07,BabyBuddha,yes,74
+item_07,Haakaa,yes,584
+item_07,Momcozy,yes,531
+item_07,Elvie,yes,187
+item_07,Pumpables,yes,35
+item_07,Ameda,yes,10
+item_07,Dr. Brown's,yes,74
+item_07,Medela,unclear,8
+item_07,Philips Avent,yes,109
+item_07,Momcozy,unclear,12
+item_07,Lansinoh,yes,81
+item_07,Motif,yes,42
+item_07,BabyBuddha,unclear,3
+item_07,Lansinoh,unclear,3
+item_07,Philips Avent,unclear,4
+item_07,Imani,yes,9
+item_07,Freemie,yes,6
+item_07,Spectra,unclear,7
+item_07,Tommee Tippee,unclear,3
+item_07,Ameda,unclear,2
+item_07,Elvie,unclear,4
+item_07,Fraupow,unclear,2
+item_07,Freemie,unclear,3
+item_07,Haakaa,unclear,6
+item_07,Imani,unclear,2
+item_07,KeaBabies,unclear,3
+item_07,Munchkin,unclear,1
+item_07,bbluv,unclear,2
+item_07,Figaroo,yes,1
+item_07,Tommee Tippee,yes,7
+item_07,Figaroo,unclear,1
+item_07,Motif,unclear,1
+item_07,Munchkin,yes,1
+item_07,Lola & Lykke,yes,1
+item_08,Dr. Brown's,no,316
+item_08,Lansinoh,no,206
+item_08,Momcozy,no,667
+item_08,Haakaa,no,118
+item_08,Lola & Lykke,no,92
+item_08,Medela,no,150
+item_08,Philips Avent,no,104
+item_08,Baby Brezza,no,496
+item_08,Ameda,no,143
+item_08,Kiinde,no,80
+item_08,Elvie,no,31
+item_08,Fraupow,no,27
+item_08,Motif,no,38
+item_08,Tommee Tippee,no,30
+item_08,Dr. Brown's,yes,5
+item_08,Lansinoh,yes,12
+item_08,Medela,yes,15
+item_08,Momcozy,yes,4
+item_08,Momcozy,unclear,3
+item_08,Kiinde,unclear,1
+item_08,Tommee Tippee,unclear,1
+item_08,Medela,unclear,2
+item_08,Philips Avent,unclear,1
+item_08,Haakaa,yes,9
+item_08,Elvie,yes,1
+item_08,Kiinde,yes,3
+item_08,Motif,yes,11
+item_08,Philips Avent,yes,1
+item_08,Haakaa,unclear,1
+item_08,Baby Brezza,yes,1
+item_09,Ameda,no,125
+item_09,Bamboobies,no,197
+item_09,Carriwell,no,159
+item_09,Dr. Brown's,no,186
+item_09,Elvie,no,210
+item_09,Fraupow,no,141
+item_09,Haakaa,no,655
+item_09,KeaBabies,no,409
+item_09,Kyte Living,no,177
+item_09,La Petite Ourse,no,431
+item_09,Lansinoh,no,163
+item_09,Lola & Lykke,no,117
+item_09,Medela,no,152
+item_09,Momcozy,no,651
+item_09,Philips Avent,no,240
+item_09,Tommee Tippee,no,139
+item_09,Lansinoh,yes,31
+item_09,Bamboobies,yes,6
+item_09,Elvie,yes,5
+item_09,Haakaa,yes,19
+item_09,Haakaa,unclear,1
+item_09,Ameda,yes,1
+item_09,Medela,yes,9
+item_09,KeaBabies,yes,6
+item_09,Momcozy,yes,4
+item_09,Kyte Living,unclear,2
+item_09,Lansinoh,unclear,1
+item_09,Medela,unclear,1
+item_09,Philips Avent,yes,2
+item_10,Momcozy,no,1149
+item_10,MooGoo,no,866
+item_10,Anointment,no,331
+item_10,Earth Mama,no,231
+item_10,KeaBabies,no,283
+item_10,Lansinoh,no,360
+item_10,Dr. Brown's,no,142
+item_10,Lansinoh,yes,59
+item_10,Ameda,no,180
+item_10,Earth Mama,yes,138
+item_10,Genesis Tallow,no,57
+item_10,Anya,no,39
+item_10,Bennetts,no,37
+item_10,Burt's Bees,no,44
+item_10,Matter Company,no,85
+item_10,Medela,no,159
+item_10,Motherlove,no,50
+item_10,Shoosha,no,39
+item_10,Medela,yes,10
+item_10,Medela,unclear,4
+item_10,Motherlove,unclear,4
+item_10,MooGoo,unclear,3
+item_10,Motherlove,yes,13
+item_10,Dr. Brown's,yes,1
+item_10,Burt's Bees,yes,2
+item_10,Lansinoh,unclear,5
+item_10,Bennetts,unclear,2
+item_10,KeaBabies,unclear,2
+item_10,Earth Mama,unclear,2
+item_10,MooGoo,yes,1
+item_10,Burt's Bees,unclear,1
+item_10,Momcozy,yes,2
+item_10,Momcozy,unclear,1
+item_11,BIBS,no,3582
+item_11,Bella Tunno,no,1048
+item_11,Bibado,no,1479
+item_11,Loulou Lollipop,no,1070
+item_11,Zoocchini,no,436
+item_11,Bumkins,no,2100
+item_11,Copper Pearl,no,2502
+item_11,Just Born,no,1732
+item_11,Kushies,no,950
+item_11,Kyte Baby,no,1763
+item_11,Avery Row,no,852
+item_11,Little Sleepies,no,1916
+item_11,Little Unicorn,no,517
+item_11,Living Textiles,no,220
+item_11,Magnetic Me,no,628
+item_11,BapronBaby,no,691
+item_11,Glitter and Spice,no,1036
+item_11,Green Sprouts,no,451
+item_11,Jollein,no,644
+item_11,Liewood,no,805
+item_11,aden + anais,no,472
+item_11,Pearhead,no,133
+item_11,BIBS,yes,121
+item_11,Tommee Tippee,no,678
+item_11,Beaba,no,308
+item_11,KeaBabies,no,772
+item_11,La Petite Ourse,no,881
+item_11,Skip Hop,no,308
+item_11,Trixie,no,817
+item_11,Lassig,no,618
+item_11,Mushie,no,278
+item_11,Cam Cam Copenhagen,no,62
+item_11,Done by Deer,no,440
+item_11,Tiny Twinkle,no,647
+item_11,Purebaby,no,273
+item_11,BabyBjörn,no,232
+item_11,Tutti Bambini,no,360
+item_11,Crane,no,157
+item_11,BIBS,unclear,4
+item_11,Itzy Ritzy,yes,9
+item_11,Itzy Ritzy,no,144
+item_11,Elodie Details,no,50
+item_11,Wean Meister,no,148
+item_11,Bobbie,no,127
+item_11,Comfy Cubs,no,83
+item_11,Haakaa,no,77
+item_11,Lulujo,no,88
+item_11,Perlimpinpin,no,14
+item_11,Pip + Phee,no,88
+item_11,Copper Pearl,yes,10
+item_11,Bibado,yes,44
+item_11,aden + anais,yes,9
+item_11,Tommee Tippee,yes,18
+item_11,Tiny Twinkle,yes,19
+item_11,Bumkins,yes,8
+item_11,Bumkins,unclear,2
+item_11,Green Sprouts,yes,4
+item_11,Little Sleepies,yes,2
+item_11,Tommee Tippee,unclear,2
+item_11,KeaBabies,yes,28
+item_11,Magnetic Me,yes,7
+item_11,Loulou Lollipop,yes,2
+item_11,Tiny Twinkle,unclear,1
+item_11,Kyte Baby,yes,7
+item_11,Kyte Baby,unclear,3
+item_11,Skip Hop,unclear,1
+item_11,Glitter and Spice,unclear,1
+item_11,Lassig,unclear,1
+item_11,Loulou Lollipop,unclear,1
+item_11,aden + anais,unclear,1
+item_11,Little Unicorn,yes,1
+item_11,Kushies,unclear,1
+item_11,Bobbie,yes,1
+item_11,Haakaa,yes,2
+item_11,BapronBaby,yes,1
+item_11,Mushie,yes,2
+item_12,aden + anais,no,1933
+item_12,Copper Pearl,no,3502
+item_12,KeaBabies,no,1636
+item_12,Little Unicorn,no,2713
+item_12,Bobbie,no,1165
+item_12,Manhattan Toy,no,814
+item_12,My Brest Friend,no,917
+item_12,Kyte Baby,yes,2
+item_12,Done by Deer,no,594
+item_12,Love to Dream,no,1015
+item_12,Comfy Cubs,no,522
+item_12,Loulou Lollipop,no,559
+item_12,Mushie,no,455
+item_12,Stokke,no,470
+item_12,Little Dutch,no,342
+item_12,Crane,no,429
+item_12,Burt's Bees Baby,no,458
+item_12,Kyte Baby,no,560
+item_12,Juddlies,no,245
+item_12,Living Textiles,no,587
+item_12,Perlimpinpin,no,229
+item_12,Pip + Phee,no,230
+item_12,Burt's Bees Baby,yes,32
+item_12,Mushie,yes,1
+item_12,Comfy Cubs,yes,6
+item_12,Copper Pearl,yes,18
+item_12,Crane,unclear,2
+item_12,Love to Dream,yes,5
+item_12,aden + anais,yes,9
+item_12,Kyte Baby,unclear,1
+item_12,KeaBabies,yes,16
+item_12,Love to Dream,unclear,4
+item_12,Little Unicorn,unclear,5
+item_12,My Brest Friend,yes,4
+item_12,Loulou Lollipop,yes,1
+item_12,Little Unicorn,yes,2
+item_12,Perlimpinpin,yes,1
+item_12,KeaBabies,unclear,1
+item_12,Mushie,unclear,1
+item_12,aden + anais,unclear,1
+item_13,Baby Works,no,2639
+item_13,Boppy,yes,1605
+item_13,Jolly Jumper,no,2891
+item_13,Momcozy,no,214
+item_13,Babymoov,no,866
+item_13,My Brest Friend,no,1112
+item_13,Avery Row,no,617
+item_13,My Brest Friend,yes,926
+item_13,Boppy,no,702
+item_13,Doomoo,no,62
+item_13,Tutti Bambini,no,520
+item_13,bbhugme,no,544
+item_13,Baby Works,yes,10
+item_13,Momcozy,yes,76
+item_13,Butterr,yes,2
+item_13,Perlimpinpin,no,25
+item_13,Snuggle Me,no,344
+item_13,Babymoov,yes,1
+item_13,My Brest Friend,unclear,28
+item_13,Butterr,no,85
+item_13,Boppy,unclear,17
+item_13,Jolly Jumper,unclear,3
+item_13,Snuggle Me,yes,86
+item_13,DockATot,no,74
+item_13,DockATot,yes,2
+item_13,Twin Z,no,17
+item_13,Babymoov,unclear,3
+item_13,Tutti Bambini,unclear,1
+item_13,Perlimpinpin,yes,4
+item_13,bbhugme,yes,11
+item_13,Snuggle Me,unclear,1
+item_13,Baby Works,unclear,2
+item_13,Twin Z,yes,7
+item_13,Doomoo,yes,5
+item_13,Jolly Jumper,yes,2
+item_13,Momcozy,unclear,1
+item_13,Zabbidoo,yes,5
+item_14,Bright Starts,no,25013
+item_14,Hape,yes,41
+item_14,Jellycat,no,25854
+item_14,Kaloo,no,13665
+item_14,TenderLeaf,no,12712
+item_14,Ubbi,no,12253
+item_14,Etta Loves,no,6671
+item_14,Fisher-Price,yes,874
+item_14,Hape,no,4208
+item_14,Itzy Ritzy,no,18026
+item_14,Janod,no,12957
+item_14,Liewood,no,8189
+item_14,Melissa & Doug,no,1996
+item_14,Plan Toys,no,6565
+item_14,BIBS,no,7839
+item_14,Baby Einstein,no,9538
+item_14,Done by Deer,no,8873
+item_14,Infantino,no,18809
+item_14,Lolli Living,no,3287
+item_14,Lovevery,no,12162
+item_14,Matchstick Monkey,no,1465
+item_14,Mushie,no,22387
+item_14,Olli Ella,no,4097
+item_14,Quark Baby,no,1810
+item_14,Sassy,no,7831
+item_14,Wee Gallery,no,11575
+item_14,Fisher-Price,no,17125
+item_14,Jollein,no,15720
+item_14,Little Tikes,no,6103
+item_14,MAGNA-TILES,no,3148
+item_14,Solly Baby,no,2514
+item_14,Trixie,no,2048
+item_14,cuddle + kind,no,4199
+item_14,Anico International,no,5306
+item_14,Avery Row,no,9128
+item_14,BRIO,no,155
+item_14,Baby Paper,no,789
+item_14,BabyBjörn,no,5401
+item_14,Bayer Design,no,1197
+item_14,Begin Again,no,6457
+item_14,Bella Tunno,no,855
+item_14,Boon,no,2772
+item_14,Bumbo,no,168
+item_14,Bunnies By The Bay,no,242
+item_14,Cam Cam Copenhagen,no,317
+item_14,Charlie Crane,no,2198
+item_14,Clementoni,no,105
+item_14,Coco Village,no,279
+item_14,Corolle,no,172
+item_14,DockATot,no,134
+item_14,EduShape,no,359
+item_14,Elou Cork,no,183
+item_14,Ergobaby,no,642
+item_14,Fabelab,no,4550
+item_14,Farm Hoppers,no,308
+item_14,Fat Brain Toys,no,3937
+item_14,Finn and Emma,no,133
+item_14,Gathre,no,215
+item_14,Glo Pals,no,230
+item_14,Green Toys,no,917
+item_14,Grimm's,no,486
+item_14,HABA,no,2866
+item_14,Hevea,no,6153
+item_14,IKEA,no,153
+item_14,Ingenuity,no,5356
+item_14,Jabadabado,no,227
+item_14,Kinderfeets,no,288
+item_14,Konges Sløjd,no,3819
+item_14,Kushies,no,512
+item_14,LEGO,no,176
+item_14,Lamaze,no,3004
+item_14,Lambs & Ivy,no,342
+item_14,Lassig,no,218
+item_14,Le Toy Van,no,376
+item_14,Lilliputiens,no,103
+item_14,Little Bird Told Me,no,956
+item_14,Little Dutch,no,10806
+item_14,Londji,no,174
+item_14,Loot Toy Co.,no,217
+item_14,Loulou Lollipop,no,487
+item_14,Lucy Darling,no,2083
+item_14,MEGA BLOKS,no,5336
+item_14,Make Me Iconic,no,11212
+item_14,Manhattan Toy,no,12920
+item_14,Mary Meyer Baby,no,344
+item_14,Maxi-Cosi,no,408
+item_14,Mideer,no,141
+item_14,Miniland,no,613
+item_14,Momcozy,no,1155
+item_14,Mon Ami Designs,no,1308
+item_14,Moulin Roty,no,263
+item_14,Munchkin,no,3953
+item_14,Möbi,no,323
+item_14,Nuby,no,2372
+item_14,Nuna,no,4019
+item_14,O.B. Designs,no,219
+item_14,Oball,no,1894
+item_14,Pearhead,no,618
+item_14,Petit Collage,no,1718
+item_14,Playmobil,no,358
+item_14,PonyCycle,no,159
+item_14,Quercetti,no,473
+item_14,Quut,no,4551
+item_14,RaZbaby,no,3057
+item_14,RollPlay,no,359
+item_14,Simmons,no,137
+item_14,Skip Hop,no,15125
+item_14,SmartMax,no,135
+item_14,Step2,no,596
+item_14,Storkcraft,no,1875
+item_14,Tegu,no,118
+item_14,Tiny Love,no,4169
+item_14,Tonies,no,3683
+item_14,Tutti Bambini,no,2458
+item_14,UPPAbaby,no,384
+item_14,Valco Baby,no,169
+item_14,Viga Toys,no,104
+item_14,Vilac,no,561
+item_14,Wild & Soft,no,1706
+item_14,Yookidoo,no,297
+item_14,Yoto,no,272
+item_14,noüka,no,803
+item_14,Baby Einstein,yes,408
+item_14,Done by Deer,yes,5
+item_14,HABA,yes,14
+item_14,Kaloo,yes,32
+item_14,Tonies,yes,93
+item_14,Yoto,yes,52
+item_14,Grimm's,yes,13
+item_14,Janod,yes,6
+item_14,Lovevery,yes,1065
+item_14,Manhattan Toy,yes,79
+item_14,Melissa & Doug,yes,135
+item_14,Plan Toys,yes,3
+item_14,TenderLeaf,yes,8
+item_14,Jollein,yes,17
+item_14,Fisher-Price,unclear,58
+item_14,BabyBjörn,yes,206
+item_14,Skip Hop,yes,202
+item_14,Etta Loves,yes,13
+item_14,Fabelab,yes,5
+item_14,Oball,yes,343
+item_14,Liewood,yes,4
+item_14,Wee Gallery,yes,3
+item_14,Ubbi,yes,5
+item_14,Ingenuity,yes,12
+item_14,UPPAbaby,yes,4
+item_14,Sassy,yes,36
+item_14,Jellycat,yes,34
+item_14,Step2,yes,10
+item_14,LEGO,yes,96
+item_14,Itzy Ritzy,yes,47
+item_14,Nuby,yes,68
+item_14,Olli Ella,yes,4
+item_14,IKEA,yes,85
+item_14,Jellycat,unclear,17
+item_14,Lolli Living,unclear,3
+item_14,Lovevery,unclear,31
+item_14,Tiny Love,unclear,16
+item_14,Baby Einstein,unclear,9
+item_14,Bright Starts,unclear,32
+item_14,Bright Starts,yes,48
+item_14,Fabelab,unclear,4
+item_14,Infantino,unclear,22
+item_14,Sassy,unclear,7
+item_14,Infantino,yes,37
+item_14,Manhattan Toy,unclear,34
+item_14,Baby Paper,yes,5
+item_14,Bumbo,yes,23
+item_14,Tiny Love,yes,66
+item_14,Itzy Ritzy,unclear,15
+item_14,Lamaze,yes,44
+item_14,Mushie,yes,17
+item_14,RaZbaby,yes,10
+item_14,Bella Tunno,yes,2
+item_14,Make Me Iconic,yes,9
+item_14,Munchkin,yes,25
+item_14,TenderLeaf,unclear,10
+item_14,Jollein,unclear,3
+item_14,Little Tikes,yes,32
+item_14,Little Dutch,yes,9
+item_14,Lolli Living,yes,4
+item_14,MEGA BLOKS,yes,37
+item_14,Wild & Soft,yes,1
+item_14,O.B. Designs,yes,2
+item_14,Maxi-Cosi,yes,4
+item_14,Ingenuity,unclear,4
+item_14,Skip Hop,unclear,4
+item_14,MAGNA-TILES,yes,48
+item_14,Fat Brain Toys,yes,24
+item_14,Yookidoo,yes,9
+item_14,Little Bird Told Me,yes,4
+item_14,Wee Gallery,unclear,5
+item_14,cuddle + kind,yes,3
+item_14,BIBS,yes,6
+item_14,Matchstick Monkey,yes,15
+item_14,Kaloo,unclear,16
+item_14,Nuna,yes,1
+item_14,Avery Row,yes,11
+item_14,Lucy Darling,yes,9
+item_14,Hevea,yes,4
+item_14,Glo Pals,yes,1
+item_14,Little Dutch,unclear,2
+item_14,Matchstick Monkey,unclear,2
+item_14,Trixie,unclear,1
+item_14,BRIO,unclear,2
+item_14,Bunnies By The Bay,unclear,2
+item_14,Fat Brain Toys,unclear,4
+item_14,HABA,unclear,5
+item_14,Janod,unclear,4
+item_14,LEGO,unclear,3
+item_14,Lilliputiens,unclear,2
+item_14,Little Tikes,unclear,8
+item_14,Londji,unclear,2
+item_14,MAGNA-TILES,unclear,2
+item_14,MEGA BLOKS,unclear,1
+item_14,Melissa & Doug,unclear,5
+item_14,Miniland,unclear,2
+item_14,Nuby,unclear,1
+item_14,Playmobil,unclear,3
+item_14,SmartMax,unclear,1
+item_14,Tonies,unclear,4
+item_14,Green Toys,yes,12
+item_14,Plan Toys,unclear,1
+item_14,BRIO,yes,8
+item_14,Boon,unclear,3
+item_14,Lilliputiens,yes,2
+item_14,Mushie,unclear,3
+item_14,Begin Again,yes,1
+item_14,Quark Baby,yes,22
+item_14,Mary Meyer Baby,yes,2
+item_14,Coco Village,yes,2
+item_14,Hape,unclear,2
+item_14,SmartMax,yes,4
+item_14,Boon,yes,4
+item_14,Bumbo,unclear,1
+item_14,Playmobil,yes,4
+item_14,Ergobaby,yes,1
+item_14,Momcozy,yes,4
+item_14,Petit Collage,unclear,2
+item_14,Bunnies By The Bay,yes,2
+item_14,Bella Tunno,unclear,2
+item_14,Möbi,yes,1
+item_14,Petit Collage,yes,1
+item_14,EduShape,yes,2
+item_14,Le Toy Van,yes,3
+item_14,Quut,unclear,2
+item_14,Anico International,yes,1
+item_14,Loulou Lollipop,yes,3
+item_14,Done by Deer,unclear,2
+item_14,Konges Sløjd,yes,2
+item_14,Lassig,yes,1
+item_14,cuddle + kind,unclear,2
+item_14,Clementoni,unclear,1
+item_14,Coco Village,unclear,1
+item_14,Elou Cork,unclear,1
+item_14,Etta Loves,unclear,1
+item_14,Finn and Emma,unclear,1
+item_14,Gathre,unclear,1
+item_14,IKEA,unclear,1
+item_14,Lamaze,unclear,1
+item_14,Lambs & Ivy,unclear,1
+item_14,Le Toy Van,unclear,1
+item_14,Liewood,unclear,2
+item_14,Lucy Darling,unclear,1
+item_14,Mideer,unclear,1
+item_14,Momcozy,unclear,1
+item_14,Olli Ella,unclear,1
+item_14,Quercetti,unclear,1
+item_14,RaZbaby,unclear,1
+item_14,RollPlay,unclear,1
+item_14,Solly Baby,unclear,1
+item_14,Step2,unclear,1
+item_14,Viga Toys,unclear,1
+item_14,Wild & Soft,unclear,1
+item_14,Yookidoo,unclear,1
+item_14,noüka,unclear,1
+item_14,Ubbi,unclear,1
+item_15,Bright Starts,no,147
+item_15,Itzy Ritzy,no,138
+item_15,Lamaze,no,174
+item_15,Lolli Living,no,80
+item_15,Skip Hop,no,87
+item_15,Little Dutch,no,108
+item_15,Tiny Love,no,118
+item_15,Manhattan Toy,no,148
+item_15,Wee Gallery,no,55
+item_15,Done by Deer,no,42
+item_15,Finn and Emma,no,28
+item_15,Infantino,no,39
+item_15,Pearhead,no,30
+item_15,Sassy,no,31
+item_15,Taf Toys,no,46
+item_15,Manhattan Toy,yes,2
+item_15,Lamaze,yes,1
+item_15,Bright Starts,yes,1
+item_15,Tiny Love,yes,3
+item_15,Sassy,yes,1
+item_15,Taf Toys,yes,1
+item_16,Obaby,no,347
+item_16,Play & Go,no,308
+item_16,3 Sprouts,no,224
+item_16,Dr. Brown's,no,375
+item_16,Kinderfeets,no,159
+item_16,Speedy Monkey,no,181
+item_16,Tutti Bambini,no,129
+item_16,Copper Pearl,no,105
+item_16,Munchkin,no,109
+item_16,Nestig,no,195
+item_16,Ubbi,no,140
+item_16,Ubbi,yes,2
+item_17,3 Sprouts,no,1839
+item_17,Boppy,no,146
+item_17,Disney Baby,no,2141
+item_17,Hape,no,518
+item_17,Infantino,no,5525
+item_17,Little Bot,no,5959
+item_17,Play & Go,no,2948
+item_17,Sassy,no,1720
+item_17,Bright Starts,no,3993
+item_17,Baby Einstein,no,1941
+item_17,Comfy Cubs,no,1718
+item_17,Lovevery,no,1284
+item_17,Plan Toys,no,1733
+item_17,Skip Hop,no,1965
+item_17,Lorena Canals,no,1721
+item_17,Toki Mats,no,1697
+item_17,Baby Einstein,yes,110
+item_17,Avery Row,no,1819
+item_17,Etta Loves,no,2085
+item_17,Quut,no,1246
+item_17,aden + anais,no,691
+item_17,Fisher-Price,no,907
+item_17,Manhattan Toy,no,630
+item_17,Done by Deer,no,1276
+item_17,Tiny Love,no,1717
+item_17,Cam Cam Copenhagen,no,586
+item_17,Copper Pearl,no,385
+item_17,Janod,no,239
+item_17,Little Dutch,no,1546
+item_17,The Little Green Sheep,no,1577
+item_17,Charlie Crane,no,230
+item_17,Gathre,no,262
+item_17,Momcozy,no,524
+item_17,FOLDiMATS,no,188
+item_17,Townsend Avenue,no,157
+item_17,Fisher-Price,yes,581
+item_17,Toddlekind,no,50
+item_17,CuddleCo,no,277
+item_17,Wunderkids,no,661
+item_17,Itzy Ritzy,no,161
+item_17,Pehr,no,119
+item_17,Little Bot,yes,36
+item_17,Lovevery,yes,793
+item_17,Infantino,yes,12
+item_17,Tiny Love,yes,86
+item_17,Etta Loves,yes,31
+item_17,Avery Row,yes,25
+item_17,Momcozy,yes,3
+item_17,Little Dutch,yes,3
+item_17,Manhattan Toy,yes,6
+item_17,Infantino,unclear,45
+item_17,Lovevery,unclear,20
+item_17,Skip Hop,yes,84
+item_17,Ingenuity,no,505
+item_17,WildBird,no,101
+item_17,Alzip,no,73
+item_17,Poppyseed Play,no,284
+item_17,Etta Loves,unclear,7
+item_17,Little Dutch,unclear,2
+item_17,Lamaze,no,94
+item_17,Bright Starts,unclear,13
+item_17,Fisher-Price,unclear,10
+item_17,Crane,no,22
+item_17,Skip Hop,unclear,3
+item_17,The Little Green Sheep,yes,2
+item_17,Nestig,no,39
+item_17,Toki Mats,yes,34
+item_17,Sassy,yes,1
+item_17,Disney Baby,yes,4
+item_17,Wunderkids,yes,3
+item_17,Tiny Love,unclear,10
+item_17,Bright Starts,yes,6
+item_17,Lorena Canals,unclear,4
+item_17,Manhattan Toy,unclear,5
+item_17,Comfy Cubs,unclear,1
+item_17,Boppy,yes,14
+item_17,Gathre,yes,5
+item_17,aden + anais,yes,1
+item_17,3 Sprouts,unclear,3
+item_17,Lamaze,yes,3
+item_17,Plan Toys,yes,1
+item_17,Wunderkids,unclear,2
+item_17,Little Bot,unclear,8
+item_17,Toddlekind,yes,7
+item_17,Crane,yes,1
+item_17,Alzip,yes,2
+item_17,Cam Cam Copenhagen,unclear,4
+item_17,Play & Go,unclear,1
+item_17,Ingenuity,yes,2
+item_17,Play & Go,yes,4
+item_17,The Little Green Sheep,unclear,3
+item_17,Sassy,unclear,3
+item_17,Ingenuity,unclear,3
+item_17,Avery Row,unclear,1
+item_17,Baby Einstein,unclear,6
+item_17,Lorena Canals,yes,4
+item_17,Toki Mats,unclear,2
+item_17,Poppyseed Play,yes,3
+item_17,Done by Deer,yes,1
+item_17,WildBird,yes,1
+item_17,Comfy Cubs,yes,3
+item_17,Charlie Crane,unclear,1
+item_17,Janod,unclear,1
+item_18,Baby Einstein,no,1361
+item_18,Done by Deer,no,816
+item_18,Infantino,no,4267
+item_18,Itzy Ritzy,no,1890
+item_18,Lucy Darling,no,1823
+item_18,WildBird,no,312
+item_18,Bright Starts,no,4650
+item_18,Dr. Brown's,no,1876
+item_18,FridaBaby,no,1040
+item_18,Malarkey Kids,no,3925
+item_18,Smily Mia,no,1118
+item_18,Haakaa,no,1124
+item_18,Mushie,no,1851
+item_18,Skip Hop,yes,4
+item_18,BIBS,no,1675
+item_18,Manhattan Toy,no,1052
+item_18,Glitter and Spice,no,770
+item_18,The Clever Baby,no,410
+item_18,Momcozy,no,857
+item_18,Bumkins,no,824
+item_18,Bella Tunno,no,914
+item_18,Hape,no,73
+item_18,Infatot,no,985
+item_18,Ingenuity,no,153
+item_18,Nuby,no,1287
+item_18,RaZbaby,no,603
+item_18,Ubbi,no,316
+item_18,Buckaroo Chew,no,1227
+item_18,Haakaa,yes,38
+item_18,Sassy,no,84
+item_18,Tikiri,no,194
+item_18,Kyte Baby,no,360
+item_18,Matchstick Monkey,no,455
+item_18,Quark Baby,no,806
+item_18,Skip Hop,no,450
+item_18,b.box,no,152
+item_18,Comotomo,no,70
+item_18,Liewood,no,412
+item_18,Moonjax,no,111
+item_18,Baby SweeTooth,no,42
+item_18,Itzy Ritzy,yes,42
+item_18,Sophie,yes,152
+item_18,MAM,no,218
+item_18,Baby Paper,no,100
+item_18,Nuby,yes,126
+item_18,Loulou Lollipop,no,656
+item_18,Munchkin,no,124
+item_18,Trixie,no,30
+item_18,Boon,no,83
+item_18,Pigeon,no,95
+item_18,Stephen Joseph,no,84
+item_18,noüka,no,81
+item_18,FridaBaby,yes,71
+item_18,Dr. Brown's,yes,17
+item_18,Green Toys,no,152
+item_18,Jollein,no,138
+item_18,Infantino,yes,15
+item_18,Sophie,no,285
+item_18,Manhattan Toy,yes,17
+item_18,Munchkin,yes,4
+item_18,Kushies,no,109
+item_18,Zoli,no,93
+item_18,Oli & Carol,no,130
+item_18,Kushies,yes,2
+item_18,Mombella,yes,21
+item_18,Smily Mia,yes,30
+item_18,Mombella,no,32
+item_18,Möbi,no,40
+item_18,RaZbaby,yes,14
+item_18,Moonjax,yes,7
+item_18,Malarkey Kids,yes,2
+item_18,Matchstick Monkey,yes,18
+item_18,Malarkey Kids,unclear,1
+item_18,Comotomo,yes,6
+item_18,Baby Einstein,yes,7
+item_18,Bright Starts,yes,7
+item_18,MAM,yes,2
+item_18,Infatot,yes,8
+item_18,Zoli,yes,2
+item_18,Tikiri,yes,2
+item_18,BIBS,yes,3
+item_18,FridaBaby,unclear,4
+item_18,Ubbi,unclear,2
+item_18,Mushie,yes,5
+item_18,Sassy,yes,5
+item_18,Boon,yes,1
+item_18,Quark Baby,yes,63
+item_18,Baby SweeTooth,yes,1
+item_18,Infantino,unclear,4
+item_18,Momcozy,yes,13
+item_18,Bright Starts,unclear,1
+item_18,Done by Deer,yes,1
+item_18,Hape,yes,1
+item_18,Lucy Darling,unclear,1
+item_18,Oli & Carol,yes,4
+item_18,Bumkins,yes,1
+item_18,Loulou Lollipop,yes,1
+item_18,Lucy Darling,yes,2
+item_18,Sophie,unclear,1
+item_18,Pigeon,yes,1
+item_19,Charlesbridge,no,712
+item_19,G.P. Putnam’s Sons Books for Young Readers,no,457
+item_19,Little Simon,no,909
+item_19,Make Believe Ideas,no,1370
+item_19,Random House Books for Young Readers,no,1566
+item_19,Usborne,no,1437
+item_19,barefoot books,no,1823
+item_19,Boynton Bookworks,no,587
+item_19,Feiwel & Friends,no,1423
+item_19,World of Eric Carle,no,711
+item_19,duopress,no,863
+item_19,Boynton Bookworks,yes,46
+item_19,Doubleday Books for Young Readers,no,132
+item_19,Left Hand Book House,no,1327
+item_19,Penguin Random House,no,611
+item_19,Candlewick Press,no,877
+item_19,Harper Collins Canada,no,324
+item_19,Dial Books,no,310
+item_19,Manhattan Toy,no,921
+item_19,Random House Studio,no,83
+item_19,Abrams Appleseed,no,282
+item_19,Chronicle Books,no,207
+item_19,Macmillan Children's Books,no,197
+item_19,Paige Tate & Co.,no,787
+item_19,Orchard Books,no,135
+item_19,Amicus,no,62
+item_19,Union Square Kids,no,31
+item_19,"Little, Brown Books for Young Readers",no,70
+item_19,ABC Books,no,23
+item_19,Usborne,yes,10
+item_19,Silver Dolphin Books,no,50
+item_19,Slumberkins,no,54
+item_19,Charlesbridge,unclear,1
+item_19,Harcourt Children's Books,no,37
+item_19,Jellycat,no,40
+item_19,LB Kids,no,19
+item_19,Peter Hammer Verlag,no,34
+item_19,Priddy Books,no,23
+item_19,barefoot books,yes,8
+item_19,Usborne,unclear,4
+item_19,Feiwel & Friends,yes,1
+item_19,Jellycat,yes,5
+item_19,World of Eric Carle,yes,14
+item_19,Paige Tate & Co.,yes,1
+item_19,Manhattan Toy,yes,3
+item_19,Chronicle Books,yes,1
+item_19,Feiwel & Friends,unclear,3
+item_19,World of Eric Carle,unclear,2
+item_19,ABC Books,yes,1
+item_19,Priddy Books,yes,1
+item_19,Boynton Bookworks,unclear,1
+item_21,Cloud B,no,528
+item_21,IKEA,no,584
+item_21,Liewood,no,1400
+item_21,Tommee Tippee,no,1376
+item_21,Tonies,no,1301
+item_21,A Little Lovely Company,no,574
+item_21,Lolli Living,no,324
+item_21,ErgoPouch,no,1256
+item_21,Trixie,no,236
+item_21,Kaloo,no,389
+item_21,bbluv,no,353
+item_21,Tutti Bambini,no,411
+item_21,Konges Sløjd,no,195
+item_21,Moonie,no,169
+item_21,Möbi,no,193
+item_21,Safety 1st,no,268
+item_21,Shnuggle,no,252
+item_21,Veille Sur Toi,no,189
+item_21,Tommee Tippee,yes,5
+item_21,IKEA,yes,9
+item_21,Liewood,yes,1
+item_21,Shnuggle,yes,2
+item_21,Cloud B,unclear,2
+item_21,IKEA,unclear,2
+item_21,Konges Sløjd,unclear,2
+item_21,Lolli Living,unclear,3
+item_21,Safety 1st,unclear,1
+item_21,Tutti Bambini,unclear,2
+item_21,Tonies,yes,1
+item_21,Cloud B,yes,1
+item_21,A Little Lovely Company,unclear,1
+item_21,Kaloo,unclear,1
+item_21,Liewood,unclear,1
+item_21,Shnuggle,unclear,1
+item_21,Trixie,unclear,1
+item_21,bbluv,unclear,1
+item_22,Chicco,no,7890
+item_22,4moms,no,33288
+item_22,Obaby,no,26437
+item_22,Phil & Teds,no,2714
+item_22,Graco,no,8488
+item_22,Cybex,no,25397
+item_22,Nuna,no,11065
+item_22,Tutti Bambini,no,20703
+item_22,iCandy,no,4824
+item_22,Joolz,no,11382
+item_22,Happiest Baby,no,4024
+item_22,Mountain Buggy,no,1828
+item_22,Arm's Reach,no,5363
+item_22,BabyBjörn,no,2418
+item_22,Bugaboo,no,5169
+item_22,Charlie Crane,no,5268
+item_22,Clair de Lune,no,3692
+item_22,Delta Children,no,10383
+item_22,Design Dua,no,1674
+item_22,Dream On Me,no,5303
+item_22,Harppa,no,2182
+item_22,Joie,no,1994
+item_22,Maxi-Cosi,no,4177
+item_22,Mockingbird,no,1428
+item_22,Romer,no,1781
+item_22,Silver Cross,no,5572
+item_22,Snüz,no,2670
+item_22,UPPAbaby,no,1751
+item_22,Voksi,no,3567
+item_22,UPPAbaby,yes,785
+item_22,4moms,unclear,71
+item_22,Joolz,unclear,16
+item_22,BabyBjörn,yes,55
+item_22,4moms,yes,804
+item_22,Happiest Baby,yes,1663
+item_22,Graco,yes,468
+item_22,Charlie Crane,yes,2
+item_22,Tutti Bambini,yes,13
+item_22,Happiest Baby,unclear,25
+item_22,Snüz,yes,46
+item_22,Bugaboo,yes,80
+item_22,Maxi-Cosi,yes,117
+item_22,Dream On Me,yes,52
+item_22,Nuna,yes,214
+item_22,Nuna,unclear,18
+item_22,Joie,yes,35
+item_22,Obaby,yes,17
+item_22,Dream On Me,unclear,13
+item_22,Joie,unclear,9
+item_22,Obaby,unclear,20
+item_22,Tutti Bambini,unclear,16
+item_22,UPPAbaby,unclear,22
+item_22,Voksi,unclear,4
+item_22,Chicco,yes,107
+item_22,Arm's Reach,yes,38
+item_22,Harppa,yes,19
+item_22,Cybex,yes,35
+item_22,Arm's Reach,unclear,7
+item_22,iCandy,unclear,10
+item_22,Delta Children,yes,35
+item_22,Harppa,unclear,3
+item_22,Design Dua,yes,5
+item_22,Mockingbird,yes,108
+item_22,Delta Children,unclear,8
+item_22,Mountain Buggy,yes,1
+item_22,Maxi-Cosi,unclear,12
+item_22,Voksi,yes,1
+item_22,Mockingbird,unclear,11
+item_22,Joolz,yes,41
+item_22,Clair de Lune,yes,2
+item_22,Silver Cross,yes,14
+item_22,BabyBjörn,unclear,11
+item_22,Phil & Teds,yes,1
+item_22,Graco,unclear,8
+item_22,Cybex,unclear,7
+item_22,Phil & Teds,unclear,11
+item_22,Silver Cross,unclear,4
+item_22,Bugaboo,unclear,4
+item_22,Charlie Crane,unclear,3
+item_22,Chicco,unclear,7
+item_22,Mountain Buggy,unclear,3
+item_22,iCandy,yes,3
+item_22,Snüz,unclear,3
+item_22,Design Dua,unclear,1
+item_22,Romer,unclear,2
+item_23,Tutti Bambini,no,17603
+item_23,Gaia Baby,no,50672
+item_23,Little Seeds,no,29490
+item_23,Stokke,no,21453
+item_23,Maxi-Cosi,no,48233
+item_23,Natart Juvenile,no,16107
+item_23,Silver Cross,no,6060
+item_23,Babyletto,no,21772
+item_23,Nestig,no,19789
+item_23,Chicco,no,5548
+item_23,Namesake,no,13067
+item_23,Nursery Works,no,14595
+item_23,Graco,no,14738
+item_23,Obaby,no,20467
+item_23,BabyBjörn,no,5459
+item_23,Comfy Cubs,no,5694
+item_23,DaVinci,no,10146
+item_23,Delta Children,no,5041
+item_23,Evolur,no,3234
+item_23,IKEA,no,3281
+item_23,Nest Juvenile,no,3356
+item_23,Newton Baby,no,9450
+item_23,Oeuf,no,3175
+item_23,Phil & Teds,no,4238
+item_23,Snüz,no,4652
+item_23,Storkcraft,no,6668
+item_23,Tulip Juvenile,no,3566
+item_23,dadada baby,no,4093
+item_23,BabyBjörn,unclear,3
+item_23,Babyletto,unclear,8
+item_23,DaVinci,unclear,3
+item_23,Delta Children,unclear,4
+item_23,Gaia Baby,unclear,8
+item_23,IKEA,unclear,6
+item_23,Natart Juvenile,unclear,3
+item_23,Nest Juvenile,unclear,4
+item_23,Obaby,unclear,5
+item_23,Oeuf,unclear,10
+item_23,Phil & Teds,unclear,3
+item_23,Stokke,unclear,5
+item_23,Tutti Bambini,unclear,4
+item_23,dadada baby,unclear,1
+item_23,IKEA,yes,243
+item_23,Nestig,yes,134
+item_23,Newton Baby,yes,315
+item_23,BabyBjörn,yes,70
+item_23,Snüz,yes,3
+item_23,Delta Children,yes,85
+item_23,Babyletto,yes,147
+item_23,Graco,yes,199
+item_23,Maxi-Cosi,yes,7
+item_23,Chicco,yes,31
+item_23,Stokke,yes,29
+item_23,DaVinci,yes,58
+item_23,Phil & Teds,yes,9
+item_23,Storkcraft,unclear,3
+item_23,Nest Juvenile,yes,15
+item_23,Tutti Bambini,yes,21
+item_23,Gaia Baby,yes,8
+item_23,Obaby,yes,5
+item_23,Natart Juvenile,yes,2
+item_23,Silver Cross,yes,6
+item_23,Maxi-Cosi,unclear,1
+item_23,Storkcraft,yes,2
+item_23,Graco,unclear,2
+item_23,Little Seeds,unclear,2
+item_23,Chicco,unclear,2
+item_23,Evolur,unclear,2
+item_23,Nestig,unclear,1
+item_23,Tulip Juvenile,unclear,1
+item_23,Evolur,yes,1
+item_23,Newton Baby,unclear,3
+item_23,dadada baby,yes,3
+item_23,Snüz,unclear,1
+item_23,Namesake,yes,1
+item_23,Little Seeds,yes,1
+item_24,Babyletto,no,1263
+item_24,DaVinci,no,2546
+item_24,Dream On Me,no,903
+item_24,Lullaby Earth,no,1266
+item_24,Newton Baby,no,5813
+item_24,Gaia Baby,no,6325
+item_24,Graco,no,2652
+item_24,Monte Design,no,4061
+item_24,Stokke,no,4718
+item_24,The Little Green Sheep,no,6980
+item_24,Obaby,no,2651
+item_24,Simmons,no,755
+item_24,Mompush,no,787
+item_24,Avocado Green Mattress,no,407
+item_24,Bear Mattress,no,410
+item_24,Charlie Crane,no,862
+item_24,CuddleCo,no,686
+item_24,HALO,no,460
+item_24,Leesa,no,414
+item_24,Namesake,no,522
+item_24,Naturepedic,no,731
+item_24,Nestig,no,604
+item_24,Silver Cross,no,756
+item_24,Snüz,no,877
+item_24,Storkcraft,no,718
+item_24,Tutti Bambini,no,657
+item_24,Bear Mattress,yes,3
+item_24,Leesa,yes,3
+item_24,Nestig,yes,17
+item_24,Newton Baby,yes,493
+item_24,Snüz,yes,3
+item_24,Babyletto,yes,36
+item_24,Naturepedic,yes,50
+item_24,Graco,yes,180
+item_24,Lullaby Earth,yes,6
+item_24,Dream On Me,unclear,3
+item_24,Gaia Baby,unclear,9
+item_24,Graco,unclear,6
+item_24,HALO,unclear,4
+item_24,Lullaby Earth,unclear,2
+item_24,Mompush,unclear,3
+item_24,Naturepedic,unclear,3
+item_24,Obaby,unclear,6
+item_24,Silver Cross,unclear,2
+item_24,Stokke,unclear,6
+item_24,Tutti Bambini,unclear,3
+item_24,DaVinci,yes,6
+item_24,HALO,yes,50
+item_24,Dream On Me,yes,12
+item_24,Tutti Bambini,yes,1
+item_24,The Little Green Sheep,yes,2
+item_24,Stokke,yes,3
+item_24,Mompush,yes,1
+item_24,Newton Baby,unclear,4
+item_24,Obaby,yes,8
+item_24,Avocado Green Mattress,yes,10
+item_24,Babyletto,unclear,4
+item_24,The Little Green Sheep,unclear,3
+item_24,Gaia Baby,yes,3
+item_24,Namesake,yes,1
+item_24,DaVinci,unclear,4
+item_24,Charlie Crane,unclear,2
+item_24,Monte Design,unclear,2
+item_24,Storkcraft,unclear,2
+item_24,CuddleCo,unclear,1
+item_24,Nestig,unclear,1
+item_24,Snüz,unclear,1
+item_25,BabyBjörn,no,1422
+item_25,Babyletto,no,191
+item_25,BreathableBaby,no,575
+item_25,Copper Pearl,no,1516
+item_25,DaVinci,no,90
+item_25,Gooselings,no,986
+item_25,HALO,no,966
+item_25,KeaBabies,no,518
+item_25,Kyte Baby,no,727
+item_25,Little Sleepies,no,1846
+item_25,Little Unicorn,no,1142
+item_25,Mushie,no,328
+item_25,Namesake,no,111
+item_25,Nestig,no,973
+item_25,Newton Baby,no,357
+item_25,Pip + Phee,no,546
+item_25,Stokke,no,1466
+item_25,The Little Green Sheep,no,1483
+item_25,Nanit,no,282
+item_25,Simmons,no,260
+item_25,Charlie Crane,no,409
+item_25,Crane,no,345
+item_25,Gaia Baby,no,790
+item_25,Jollein,no,352
+item_25,Joolz,no,417
+item_25,Perlimpinpin,no,423
+item_25,Silver Cross,no,386
+item_25,Tutti Bambini,no,624
+item_25,Loulou Lollipop,no,621
+item_25,HALO,yes,14
+item_25,Lambs & Ivy,no,78
+item_25,the OVer company,no,430
+item_25,BabaBing,no,159
+item_25,Kushies,no,183
+item_25,Snüz,no,198
+item_25,Solly Baby,no,224
+item_25,the OVer company,yes,2
+item_25,Living Textiles,no,146
+item_25,Pehr,no,219
+item_25,Momcozy,no,206
+item_25,WildBird,no,257
+item_25,KeaBabies,yes,15
+item_25,ErgoPouch,no,53
+item_25,Rookie Humans,no,152
+item_25,Bugaboo,no,53
+item_25,Babyletto,yes,8
+item_25,Lulujo,no,33
+item_25,Nest Designs,no,44
+item_25,gunamuna,no,33
+item_25,Snüz,yes,1
+item_25,Newton Baby,yes,18
+item_25,BabyBjörn,yes,2
+item_25,Nestig,yes,6
+item_25,Mushie,yes,1
+item_25,Nanit,yes,5
+item_25,Stokke,yes,2
+item_25,ErgoPouch,yes,2
+item_25,Copper Pearl,yes,1
+item_25,Little Sleepies,yes,1
+item_25,Loulou Lollipop,unclear,1
+item_25,Bugaboo,yes,2
+item_26,Baby Pal,no,17799
+item_26,Momcozy,no,14564
+item_26,Owlet,no,7037
+item_26,Levana,no,692
+item_26,Owlet,yes,6347
+item_26,Bebcare,no,3447
+item_26,VTimes,no,2113
+item_26,Babysense,no,2642
+item_26,LeapFrog,no,1194
+item_26,Nanit,no,6487
+item_26,Maxi-Cosi,no,3012
+item_26,Babymoov,no,1647
+item_26,Nanit,yes,1403
+item_26,Hubble Connected,no,2634
+item_26,VAVA,no,3623
+item_26,Philips Avent,no,1575
+item_26,BEMPU,yes,3
+item_26,Miku,yes,108
+item_26,Infant Optics,no,635
+item_26,Snuza,yes,158
+item_26,Eufy,yes,490
+item_26,Eufy,no,199
+item_26,Momcozy,yes,185
+item_26,Vtech,no,841
+item_26,DoHonest,no,373
+item_26,Philips Avent,yes,39
+item_26,Vtech,yes,639
+item_26,HelloBaby,no,258
+item_26,Snuza,no,397
+item_26,Tweetycam,no,526
+item_26,Owlet,unclear,55
+item_26,ANMEATE,no,168
+item_26,BEMPU,no,181
+item_26,CuboAi,no,149
+item_26,Invidyo,no,149
+item_26,Miku,no,174
+item_26,Motorola,no,150
+item_26,Tommee Tippee,no,215
+item_26,infanttech,no,166
+item_26,VTimes,yes,12
+item_26,Levana,unclear,2
+item_26,Infant Optics,yes,490
+item_26,Nanit,unclear,32
+item_26,HelloBaby,yes,494
+item_26,Babysense,yes,226
+item_26,Maxi-Cosi,yes,12
+item_26,Invidyo,yes,2
+item_26,Motorola,yes,73
+item_26,Momcozy,unclear,49
+item_26,Philips Avent,unclear,11
+item_26,Baby Pal,unclear,10
+item_26,Snuza,unclear,7
+item_26,CuboAi,yes,67
+item_26,LeapFrog,yes,36
+item_26,Levana,yes,24
+item_26,VAVA,yes,68
+item_26,infanttech,yes,2
+item_26,Bebcare,yes,27
+item_26,VAVA,unclear,6
+item_26,Hubble Connected,yes,32
+item_26,Bebcare,unclear,3
+item_26,Hubble Connected,unclear,8
+item_26,Vtech,unclear,12
+item_26,Baby Pal,yes,43
+item_26,HelloBaby,unclear,9
+item_26,Tommee Tippee,yes,2
+item_26,Babysense,unclear,12
+item_26,infanttech,unclear,2
+item_26,ANMEATE,yes,5
+item_26,Infant Optics,unclear,9
+item_26,Tweetycam,yes,7
+item_26,Babymoov,yes,2
+item_26,DoHonest,yes,3
+item_26,LeapFrog,unclear,1
+item_26,Eufy,unclear,1
+item_26,Babymoov,unclear,1
+item_26,Maxi-Cosi,unclear,1
+item_27,Babyletto,no,1086
+item_27,Maxi-Cosi,no,310
+item_27,Obaby,no,650
+item_27,Namesake,no,235
+item_27,Natart Juvenile,no,287
+item_27,Little Seeds,no,558
+item_27,Nursery Works,no,400
+item_27,Nurture&,no,114
+item_27,Nestig,no,287
+item_27,Storkcraft,no,123
+item_27,DaVinci,no,148
+item_27,Evolur,no,67
+item_27,Gaia Baby,no,78
+item_27,Graco,no,172
+item_27,Oeuf,no,58
+item_27,Silver Cross,no,103
+item_27,Stokke,no,160
+item_27,dadada baby,no,82
+item_27,DaVinci,yes,5
+item_27,Natart Juvenile,unclear,2
+item_27,Babyletto,yes,7
+item_27,Babyletto,unclear,2
+item_27,Storkcraft,yes,1
+item_27,DaVinci,unclear,1
+item_27,Nursery Works,unclear,1
+item_27,Nurture&,yes,1
+item_28,Ergobaby,no,784
+item_28,Graco,no,1978
+item_28,Liewood,no,927
+item_28,Mama Shack,no,1709
+item_28,Skip Hop,no,1711
+item_28,Storkcraft,no,1701
+item_28,The Little Bumble Co.,no,2778
+item_28,Baby Works,no,858
+item_28,Herschel,no,670
+item_28,Jollein,no,550
+item_28,Living Textiles,no,982
+item_28,Maxi-Cosi,no,495
+item_28,Townsend Avenue,no,750
+item_28,WildBird,no,971
+item_28,ApiAfrique,no,1163
+item_28,Ubbi,no,490
+item_28,Keekaroo,yes,287
+item_28,Skip Hop,yes,131
+item_28,Elodie Details,no,776
+item_28,Avery Row,no,1434
+item_28,Finnson,no,759
+item_28,Jool Baby,no,1080
+item_28,BabaBing,no,453
+item_28,Babyletto,no,449
+item_28,Bumbo,no,459
+item_28,Cam Cam Copenhagen,no,535
+item_28,CuddleCo,no,738
+item_28,DaVinci,no,465
+item_28,Gathre,no,538
+item_28,Hatch,no,934
+item_28,KeaBabies,no,729
+item_28,Keekaroo,no,493
+item_28,Munchkin,no,504
+item_28,Namesake,no,503
+item_28,Naturepedic,no,529
+item_28,Shnuggle,no,497
+item_28,Simmons,no,716
+item_28,Snüz,no,448
+item_28,Studio Noos,no,476
+item_28,Tiny Twinkle,no,796
+item_28,Tutti Bambini,no,653
+item_28,Upseat,no,490
+item_28,Shnuggle,yes,9
+item_28,Ubbi,yes,27
+item_28,Jool Baby,yes,11
+item_28,Munchkin,yes,29
+item_28,Bumbo,yes,28
+item_28,Hatch,yes,21
+item_28,Gathre,yes,4
+item_28,Mama Shack,unclear,1
+item_28,Living Textiles,unclear,3
+item_28,Graco,yes,13
+item_28,Hatch,unclear,3
+item_28,Jool Baby,unclear,1
+item_28,Baby Works,yes,2
+item_28,Snüz,yes,1
+item_28,Ubbi,unclear,1
+item_28,KeaBabies,yes,5
+item_28,Tutti Bambini,yes,1
+item_28,Maxi-Cosi,yes,1
+item_28,Babyletto,yes,3
+item_28,Naturepedic,yes,1
+item_28,Graco,unclear,2
+item_28,Keekaroo,unclear,2
+item_28,WildBird,yes,1
+item_28,Finnson,unclear,1
+item_28,Skip Hop,unclear,2
+item_28,Upseat,yes,7
+item_28,Avery Row,unclear,1
+item_28,Baby Works,unclear,1
+item_28,Upseat,unclear,1
+item_28,Herschel,yes,1
+item_28,Storkcraft,unclear,1
+item_29,Delta Children,no,3614
+item_29,Gaia Baby,no,4511
+item_29,Dream On Me,no,5908
+item_29,Babyletto,no,3870
+item_29,Carter's,no,3297
+item_29,Comfy Cubs,no,3562
+item_29,DaVinci,no,3268
+item_29,Graco,no,3811
+item_29,IKEA,no,3410
+item_29,Stokke,no,4599
+item_29,Delta Children,yes,8
+item_29,IKEA,yes,77
+item_29,Graco,yes,45
+item_29,Gaia Baby,unclear,5
+item_29,Carter's,yes,2
+item_29,DaVinci,yes,3
+item_29,Delta Children,unclear,3
+item_29,DaVinci,unclear,1
+item_29,Dream On Me,unclear,10
+item_29,Babyletto,unclear,1
+item_29,Stokke,yes,3
+item_29,Gaia Baby,yes,2
+item_29,IKEA,unclear,5
+item_29,Stokke,unclear,4
+item_29,Graco,unclear,5
+item_29,Babyletto,yes,1
+item_29,Carter's,unclear,1
+item_29,Comfy Cubs,unclear,1
+item_30,Diaper Genie,no,2038
+item_30,Jool Baby,no,1178
+item_30,Diaper Genie,yes,1013
+item_30,Momcozy,no,1137
+item_30,Ubbi,yes,643
+item_30,Prince Lionheart,no,127
+item_30,Ubbi,no,107
+item_30,Dekor,no,42
+item_30,Shnuggle,no,171
+item_30,Pure Magic,no,95
+item_30,Munchkin,no,68
+item_30,Dekor,yes,81
+item_30,Munchkin,yes,158
+item_30,Diaper Genie,unclear,49
+item_30,Ubbi,unclear,4
+item_30,Prince Lionheart,unclear,2
+item_30,Jool Baby,unclear,5
+item_30,Momcozy,unclear,5
+item_30,Shnuggle,yes,1
+item_30,Jool Baby,yes,8
+item_30,Momcozy,yes,8
+item_30,Prince Lionheart,yes,3
+item_31,Babyletto,no,430
+item_31,Best Home Furnishings,no,2782
+item_31,CHITA LIVING,no,71
+item_31,CuddleCo,no,1201
+item_31,DaVinci,no,793
+item_31,Delta Children,no,361
+item_31,Evolur,no,48
+item_31,Gaia Baby,no,1194
+item_31,Graco,no,45
+item_31,La-Z-Boy,no,197
+item_31,Little Seeds,no,511
+item_31,Living Spaces,no,641
+item_31,Mamazing,no,998
+item_31,Maxi-Cosi,no,66
+item_31,Monte Design,no,992
+item_31,Namesake,no,759
+item_31,Nurture&,no,24
+item_31,Obaby,no,685
+item_31,Pottery Barn Kids,no,233
+item_31,Silver Cross,no,869
+item_31,Storkcraft,no,363
+item_31,Tutti Bambini,no,1402
+item_31,babyGap by Delta Children,no,67
+item_31,iL Tutto,no,948
+item_31,DaVinci,yes,35
+item_31,CHITA LIVING,yes,35
+item_31,La-Z-Boy,yes,144
+item_31,Babyletto,yes,93
+item_31,Living Spaces,unclear,7
+item_31,Nurture&,yes,44
+item_31,Pottery Barn Kids,yes,54
+item_31,iL Tutto,yes,8
+item_31,babyGap by Delta Children,yes,7
+item_31,Tutti Bambini,yes,2
+item_31,Living Spaces,yes,15
+item_31,Graco,yes,2
+item_31,Namesake,yes,15
+item_31,Delta Children,yes,13
+item_31,Pottery Barn Kids,unclear,3
+item_31,Nurture&,unclear,2
+item_31,Monte Design,yes,5
+item_31,Storkcraft,yes,8
+item_31,Evolur,yes,2
+item_31,Best Home Furnishings,yes,4
+item_31,Mamazing,yes,39
+item_31,CuddleCo,unclear,1
+item_31,La-Z-Boy,unclear,3
+item_31,Babyletto,unclear,1
+item_31,Best Home Furnishings,unclear,4
+item_31,Storkcraft,unclear,4
+item_31,Mamazing,unclear,9
+item_31,DaVinci,unclear,1
+item_31,iL Tutto,unclear,14
+item_31,Gaia Baby,unclear,8
+item_31,Tutti Bambini,unclear,2
+item_31,Delta Children,unclear,1
+item_31,Obaby,yes,1
+item_31,CHITA LIVING,unclear,1
+item_31,Monte Design,unclear,2
+item_31,Silver Cross,unclear,1
+item_32,LILLYDOO,no,604
+item_32,Aleva Naturals,no,951
+item_32,Biom,no,182
+item_32,Bunjie,no,8
+item_32,Burt's Bees,no,369
+item_32,Coterie,no,256
+item_32,Honest,no,58
+item_32,Mama Bear,no,27
+item_32,Manukind,no,79
+item_32,Momcozy,no,171
+item_32,My Royal Baby,no,649
+item_32,Naty,no,75
+item_32,Nest Designs,no,111
+item_32,Pampers,no,198
+item_32,Sudocrem,no,20
+item_32,Terra,no,121
+item_32,Ubbi,no,6
+item_32,WaterWipes,no,129
+item_32,WaterWipes,yes,302
+item_32,Pampers,yes,116
+item_32,Honest,yes,61
+item_32,Coterie,yes,18
+item_32,Ubbi,yes,2
+item_32,Aleva Naturals,yes,2
+item_32,Mama Bear,yes,3
+item_32,Aleva Naturals,unclear,2
+item_32,LILLYDOO,unclear,1
+item_32,Terra,yes,1
+item_32,Burt's Bees,unclear,2
+item_32,Burt's Bees,yes,2
+item_32,LILLYDOO,yes,1
+item_32,Naty,yes,1
+item_32,My Royal Baby,unclear,1
+item_32,WaterWipes,unclear,1
+item_32,Pampers,unclear,1
+item_33,Aquaphor,no,3400
+item_33,Baby Butz,no,4660
+item_33,Boogie,no,4692
+item_33,Boudreaux’s Butt Paste,no,5159
+item_33,Burt's Bees,no,4523
+item_33,Honest,no,4814
+item_33,Lolo,no,4801
+item_33,Pinxav,no,4467
+item_33,Weleda,no,5155
+item_33,Aleva Naturals,no,3957
+item_33,Attitude,no,4029
+item_33,Matter Company,no,905
+item_33,TheraSkin,no,6688
+item_33,Zoey Naturals,no,3962
+item_33,Boudreaux’s Butt Paste,yes,1068
+item_33,Desitin,yes,945
+item_33,Kokoso,no,1325
+item_33,Aquaphor,yes,2288
+item_33,Coterie,yes,33
+item_33,MooGoo,no,98
+item_33,Childs Farm,no,347
+item_33,Desitin,no,774
+item_33,Convatec,no,671
+item_33,Aveeno,no,257
+item_33,Coterie,no,125
+item_33,Weleda,yes,86
+item_33,Earth Mama,no,316
+item_33,Baja Baby,no,246
+item_33,Bennetts,no,100
+item_33,Esembly,no,151
+item_33,Rowe Casa Organics,no,406
+item_33,Shoosha,no,241
+item_33,Honest,yes,78
+item_33,Aleva Naturals,unclear,4
+item_33,Attitude,unclear,2
+item_33,TheraSkin,unclear,6
+item_33,Zoey Naturals,unclear,2
+item_33,Esembly,yes,10
+item_33,Pinxav,yes,64
+item_33,Earth Mama,yes,156
+item_33,Baby Butz,yes,12
+item_33,Burt's Bees,yes,54
+item_33,Boudreaux’s Butt Paste,unclear,43
+item_33,Boogie,yes,69
+item_33,Matter Company,yes,2
+item_33,Aquaphor,unclear,17
+item_33,Honest,unclear,22
+item_33,Weleda,unclear,6
+item_33,Desitin,unclear,9
+item_33,Burt's Bees,unclear,2
+item_33,Pinxav,unclear,8
+item_33,Aveeno,yes,15
+item_33,Baby Butz,unclear,1
+item_33,Lolo,unclear,4
+item_33,Childs Farm,yes,1
+item_33,Convatec,yes,4
+item_33,Rowe Casa Organics,yes,1
+item_33,TheraSkin,yes,1
+item_33,Zoey Naturals,yes,1
+item_33,Attitude,yes,2
+item_33,Bennetts,yes,1
+item_33,Boogie,unclear,1
+item_34,All Good,no,8577
+item_34,Kruidvat,no,9835
+item_34,Libero,no,2883
+item_34,Pampers,yes,4810
+item_34,Hello Bello,no,3100
+item_34,Pampers,no,7855
+item_34,Terra,no,4642
+item_34,Alppi,no,2423
+item_34,Bambo Nature,no,3385
+item_34,Bc Babycare,no,2944
+item_34,Coterie,no,2528
+item_34,Field & Future by H-E-B,no,2668
+item_34,Fixies,no,2799
+item_34,Fred & Flo,no,2418
+item_34,Freestyle,no,2473
+item_34,Huggies,no,4916
+item_34,LILLYDOO,no,2400
+item_34,Mama Bear,no,3275
+item_34,Manukind,no,3407
+item_34,Tooshies,no,3776
+item_34,babylove (dm),no,2557
+item_34,bumbum,no,2746
+item_34,Huggies,yes,4133
+item_34,Freestyle,yes,113
+item_34,Coterie,yes,633
+item_34,bumbum,yes,32
+item_34,Hello Bello,yes,192
+item_34,Mama Bear,yes,50
+item_34,Kruidvat,unclear,15
+item_34,All Good,yes,1
+item_34,Field & Future by H-E-B,yes,1
+item_34,Pampers,unclear,64
+item_34,Kruidvat,yes,4
+item_34,Manukind,yes,3
+item_34,Hello Bello,unclear,4
+item_34,babylove (dm),unclear,7
+item_34,Huggies,unclear,20
+item_34,Manukind,unclear,4
+item_34,Fred & Flo,yes,1
+item_34,Alppi,unclear,3
+item_34,Bc Babycare,unclear,8
+item_34,Coterie,unclear,3
+item_34,Fred & Flo,unclear,5
+item_34,LILLYDOO,unclear,4
+item_34,bumbum,unclear,3
+item_34,Tooshies,yes,4
+item_34,babylove (dm),yes,6
+item_34,Bambo Nature,yes,17
+item_34,Terra,yes,6
+item_34,Fixies,yes,1
+item_34,Field & Future by H-E-B,unclear,2
+item_34,Bambo Nature,unclear,2
+item_34,Freestyle,unclear,2
+item_34,Libero,unclear,4
+item_34,Mama Bear,unclear,2
+item_34,Terra,unclear,3
+item_34,Tooshies,unclear,2
+item_34,Libero,yes,3
+item_34,LILLYDOO,yes,8
+item_34,Bc Babycare,yes,1
+item_34,All Good,unclear,1
+item_34,Alppi,yes,1
+item_35,OUT YNDR CLUB,no,3449
+item_35,TIBA + MARL,no,754
+item_35,Elodie Details,no,1378
+item_35,Itzy Ritzy,no,1971
+item_35,Avery Row,no,1966
+item_35,Done by Deer,no,814
+item_35,Finnson,no,1400
+item_35,Skip Hop,no,2277
+item_35,WildBird,no,2218
+item_35,Matt & Nat,no,629
+item_35,Caraa,no,1157
+item_35,Momcozy,no,618
+item_35,KeaBabies,no,1725
+item_35,Freshly Picked,yes,15
+item_35,Freshly Picked,no,2416
+item_35,Ubbi,no,604
+item_35,iCandy,no,713
+item_35,Bugaboo,no,479
+item_35,Newton Baby,no,1365
+item_35,Stokke,no,473
+item_35,Herschel,no,917
+item_35,Joolz,no,1970
+item_35,Maxi-Cosi,no,721
+item_35,Skip Hop,yes,41
+item_35,Thule,no,568
+item_35,Baby on Board,no,609
+item_35,Wildride,no,1050
+item_35,Dagne Dover,no,1355
+item_35,Silver Cross,no,705
+item_35,MiniMeis,no,1324
+item_35,Red Rover,no,1105
+item_35,Magnetic Me,no,478
+item_35,Beaba,no,548
+item_35,Ayla & Co,no,475
+item_35,BabaBing,no,507
+item_35,Cam Cam Copenhagen,no,480
+item_35,Doomoo,no,485
+item_35,Enya Mond,no,468
+item_35,Fox & Sparrow Co,no,471
+item_35,Higton,no,473
+item_35,Infantino,no,660
+item_35,Ju-Ju-Be,no,466
+item_35,KAOS,no,470
+item_35,Loopie,no,482
+item_35,Perlimpinpin,no,468
+item_35,Phil & Teds,no,483
+item_35,TWELVElittle,no,582
+item_35,Itzy Ritzy,yes,42
+item_35,Ju-Ju-Be,yes,13
+item_35,Dagne Dover,yes,66
+item_35,Ubbi,yes,12
+item_35,WildBird,unclear,2
+item_35,Ayla & Co,yes,6
+item_35,Cam Cam Copenhagen,unclear,5
+item_35,Dagne Dover,unclear,6
+item_35,KeaBabies,unclear,4
+item_35,Elodie Details,unclear,2
+item_35,Skip Hop,unclear,8
+item_35,Herschel,yes,5
+item_35,Finnson,unclear,2
+item_35,Itzy Ritzy,unclear,6
+item_35,Caraa,yes,7
+item_35,Red Rover,yes,3
+item_35,Bugaboo,yes,3
+item_35,Higton,yes,6
+item_35,Ayla & Co,unclear,2
+item_35,Beaba,unclear,1
+item_35,Caraa,unclear,2
+item_35,Doomoo,unclear,2
+item_35,Higton,unclear,3
+item_35,Infantino,unclear,3
+item_35,Joolz,unclear,5
+item_35,Ju-Ju-Be,unclear,4
+item_35,Matt & Nat,unclear,4
+item_35,Maxi-Cosi,unclear,4
+item_35,Momcozy,unclear,3
+item_35,OUT YNDR CLUB,unclear,1
+item_35,Phil & Teds,unclear,3
+item_35,Stokke,unclear,2
+item_35,Wildride,unclear,3
+item_35,iCandy,unclear,4
+item_35,Joolz,yes,3
+item_35,KeaBabies,yes,8
+item_35,Done by Deer,yes,2
+item_35,Beaba,yes,2
+item_35,OUT YNDR CLUB,yes,4
+item_35,Momcozy,yes,1
+item_35,Thule,yes,1
+item_35,Silver Cross,yes,1
+item_35,MiniMeis,yes,4
+item_35,Avery Row,unclear,1
+item_35,Done by Deer,unclear,1
+item_35,Enya Mond,unclear,1
+item_35,Fox & Sparrow Co,unclear,1
+item_35,Freshly Picked,unclear,1
+item_35,Herschel,unclear,1
+item_35,Magnetic Me,unclear,1
+item_35,Newton Baby,unclear,1
+item_35,Perlimpinpin,unclear,1
+item_35,Red Rover,unclear,1
+item_35,TIBA + MARL,unclear,1
+item_35,TWELVElittle,unclear,1
+item_35,Ubbi,unclear,1
+item_35,BabaBing,unclear,1
+item_35,Baby on Board,unclear,1
+item_35,Loopie,yes,1
+item_35,Avery Row,yes,1
+item_36,Beauty From Bees,no,1106
+item_36,Coterie,no,669
+item_36,E45,no,1292
+item_36,Mustela,no,449
+item_36,Aveeno,no,424
+item_36,Earth Mama,no,1410
+item_36,Frida,no,667
+item_36,Lolo,no,417
+item_36,The Unscented Company,no,852
+item_36,Aleva Naturals,no,733
+item_36,Anointment,no,478
+item_36,Aquaphor,no,697
+item_36,Attitude,no,409
+item_36,BB&CO,no,403
+item_36,Baja Baby,no,401
+item_36,Bioderma,no,333
+item_36,Bubbsi,no,832
+item_36,Burt's Bees,no,640
+item_36,CeraVe,no,596
+item_36,Childs Farm,no,715
+item_36,EllaOla,no,689
+item_36,Eucerin,no,623
+item_36,La Roche-Posay,no,328
+item_36,Mavey Jaymes,no,448
+item_36,MooGoo,no,340
+item_36,Mushie,no,688
+item_36,My Royal Baby,no,334
+item_36,Oh Baby!,no,719
+item_36,Original Sprout,no,587
+item_36,Rowe Casa Organics,no,625
+item_36,Shoosha,no,641
+item_36,Weleda,no,580
+item_36,sebamed,no,628
+item_36,Aveeno,yes,117
+item_36,Mustela,yes,125
+item_36,Aquaphor,yes,48
+item_36,CeraVe,yes,148
+item_36,Bioderma,yes,7
+item_36,La Roche-Posay,yes,12
+item_36,Attitude,yes,12
+item_36,Childs Farm,unclear,7
+item_36,Eucerin,yes,21
+item_36,Coterie,yes,3
+item_36,Frida,yes,50
+item_36,Burt's Bees,yes,7
+item_36,Oh Baby!,unclear,3
+item_36,sebamed,unclear,2
+item_36,Earth Mama,yes,4
+item_36,Attitude,unclear,3
+item_36,Baja Baby,unclear,2
+item_36,CeraVe,unclear,2
+item_36,EllaOla,unclear,1
+item_36,Mavey Jaymes,unclear,1
+item_36,My Royal Baby,unclear,3
+item_36,Weleda,unclear,4
+item_36,E45,yes,4
+item_36,The Unscented Company,yes,7
+item_36,Weleda,yes,5
+item_36,Beauty From Bees,unclear,2
+item_36,MooGoo,unclear,1
+item_36,Mushie,unclear,1
+item_36,Original Sprout,unclear,1
+item_36,Childs Farm,yes,2
+item_36,Mushie,yes,1
+item_36,sebamed,yes,2
+item_36,Bubbsi,yes,2
+item_36,Aquaphor,unclear,1
+item_36,Rowe Casa Organics,unclear,1
+item_36,Mustela,unclear,2
+item_36,MooGoo,yes,6
+item_36,Beauty From Bees,yes,3
+item_36,Earth Mama,unclear,1
+item_36,Oh Baby!,yes,2
+item_36,Aveeno,unclear,1
+item_36,Eucerin,unclear,1
+item_36,EllaOla,yes,2
+item_37,8 Sheep Organics,no,1743
+item_37,Aleva Naturals,no,2608
+item_37,Aveeno,no,2285
+item_37,MooGoo,no,3638
+item_37,Baja Baby,no,3736
+item_37,Mustela,no,553
+item_37,Aquaphor,no,564
+item_37,EUBOS,no,784
+item_37,Weleda,no,1207
+item_37,Earth Mama,no,1261
+item_37,sebamed,no,597
+item_37,Childs Farm,no,813
+item_37,Matter Company,no,259
+item_37,La Roche-Posay,no,290
+item_37,Burt's Bees,no,388
+item_37,Attitude,no,389
+item_37,Aveeno,yes,358
+item_37,Bubbsi,no,308
+item_37,EllaOla,no,591
+item_37,Mamaearth,no,191
+item_37,Mushie,no,400
+item_37,Mustela,yes,118
+item_37,Rowe Casa Organics,no,377
+item_37,Lolo,no,394
+item_37,CeraVe,yes,320
+item_37,Shoosha,no,754
+item_37,Aquaphor,yes,439
+item_37,Bioderma,yes,5
+item_37,La Roche-Posay,yes,36
+item_37,E45,no,392
+item_37,Avène,no,470
+item_37,Coterie,no,130
+item_37,Suavinex,no,395
+item_37,Bennetts,no,124
+item_37,Bioderma,no,204
+item_37,CeraVe,no,179
+item_37,Original Sprout,no,168
+item_37,Avène,yes,43
+item_37,Earth Mama,yes,34
+item_37,8 Sheep Organics,yes,17
+item_37,Attitude,yes,11
+item_37,MooGoo,unclear,5
+item_37,Weleda,yes,25
+item_37,Burt's Bees,yes,14
+item_37,Lolo,unclear,2
+item_37,Aleva Naturals,unclear,6
+item_37,Aquaphor,unclear,6
+item_37,E45,unclear,3
+item_37,E45,yes,4
+item_37,sebamed,yes,5
+item_37,8 Sheep Organics,unclear,2
+item_37,Suavinex,unclear,2
+item_37,Baja Baby,unclear,6
+item_37,EllaOla,yes,3
+item_37,Weleda,unclear,7
+item_37,Bubbsi,yes,4
+item_37,Aveeno,unclear,5
+item_37,EUBOS,unclear,3
+item_37,Mustela,unclear,2
+item_37,Childs Farm,yes,3
+item_37,Childs Farm,unclear,3
+item_37,MooGoo,yes,5
+item_37,Avène,unclear,1
+item_37,Bioderma,unclear,1
+item_37,Bubbsi,unclear,1
+item_37,Burt's Bees,unclear,1
+item_37,CeraVe,unclear,1
+item_37,Coterie,unclear,1
+item_37,EllaOla,unclear,1
+item_37,La Roche-Posay,unclear,1
+item_37,Mamaearth,unclear,1
+item_37,Matter Company,unclear,1
+item_37,Mushie,unclear,1
+item_37,Original Sprout,unclear,1
+item_37,Rowe Casa Organics,unclear,3
+item_37,Shoosha,unclear,1
+item_37,Mamaearth,yes,1
+item_37,Aleva Naturals,yes,1
+item_37,Coterie,yes,6
+item_37,sebamed,unclear,1
+item_37,EUBOS,yes,1
+item_38,Blooming Bath,no,2444
+item_38,Infantino,no,1150
+item_38,Shnuggle,no,1560
+item_38,Stokke,no,360
+item_38,The First Years,no,1631
+item_38,Beaba,no,765
+item_38,IKEA,yes,47
+item_38,Skip Hop,no,1408
+item_38,The First Years,yes,23
+item_38,4moms,no,618
+item_38,Shnuggle,yes,30
+item_38,Stokke,yes,99
+item_38,Blooming Bath,unclear,9
+item_38,Skip Hop,yes,76
+item_38,Boon,yes,17
+item_38,Babymoov,no,323
+item_38,Boon,no,282
+item_38,IKEA,no,244
+item_38,Roger Armstrong,no,250
+item_38,Tutti Bambini,no,369
+item_38,4moms,yes,20
+item_38,Blooming Bath,yes,5
+item_38,4moms,unclear,4
+item_38,Infantino,unclear,12
+item_38,The First Years,unclear,5
+item_38,Shnuggle,unclear,1
+item_38,Babymoov,unclear,2
+item_38,Beaba,yes,2
+item_38,Skip Hop,unclear,4
+item_38,Tutti Bambini,unclear,1
+item_38,Babymoov,yes,2
+item_38,Beaba,unclear,1
+item_38,Infantino,yes,2
+item_38,IKEA,unclear,1
+item_39,Copper Pearl,no,186
+item_39,Just Born,no,205
+item_39,Little Unicorn,no,148
+item_39,Tikiri,no,40
+item_39,Kyte Baby,no,85
+item_39,Little Sleepies,no,70
+item_39,Tutti Bambini,no,17
+item_39,Zoocchini,no,62
+item_39,Purebaby,no,83
+item_39,aden + anais,no,117
+item_39,MiniBoo,no,60
+item_39,Momcozy,no,154
+item_39,Loulou Lollipop,no,115
+item_39,Baja Baby,no,99
+item_39,Burt's Bees Baby,no,96
+item_39,Comfy Cubs,no,106
+item_39,KeaBabies,no,101
+item_39,Little Dutch,no,21
+item_39,KeaBabies,yes,9
+item_39,Copper Pearl,yes,1
+item_39,Dock & Bay,no,33
+item_39,Liewood,no,32
+item_39,Mushie,no,37
+item_39,Trixie,no,13
+item_39,Bamboobino,no,15
+item_39,Crane,no,15
+item_39,Burt's Bees Baby,yes,11
+item_39,MiniBoo,yes,2
+item_39,aden + anais,yes,1
+item_39,Kyte Baby,yes,1
+item_39,Mushie,yes,2
+item_40,Just Born,no,2493
+item_40,Kyte Baby,no,1104
+item_40,Liewood,no,556
+item_40,Love to Dream,no,1423
+item_40,Loulou Lollipop,no,1461
+item_40,Copper Pearl,no,1289
+item_40,Momcozy,no,1107
+item_40,Baja Baby,no,660
+item_40,Burt's Bees Baby,no,353
+item_40,Comfy Cubs,no,363
+item_40,Gerber,no,400
+item_40,Jollein,no,577
+item_40,KeaBabies,no,412
+item_40,Kushies,no,340
+item_40,Little Dutch,no,343
+item_40,Little Sleepies,no,500
+item_40,Lolo,no,338
+item_40,Lulujo,no,676
+item_40,Mushie,no,345
+item_40,Perlimpinpin,no,360
+item_40,Shnuggle,no,684
+item_40,aden + anais,no,581
+item_40,Gerber,yes,1
+item_40,Burt's Bees Baby,yes,5
+item_40,KeaBabies,yes,4
+item_40,Copper Pearl,yes,1
+item_40,Kyte Baby,unclear,2
+item_40,KeaBabies,unclear,1
+item_40,Lulujo,unclear,1
+item_40,Kyte Baby,yes,1
+item_41,All The Small Tees,no,4930
+item_41,Bobbie,no,603
+item_41,Copper Pearl,no,9511
+item_41,Gerber,no,13293
+item_41,Kite,no,3890
+item_41,Konges Sløjd,no,3096
+item_41,Little Sleepies,no,11289
+item_41,Kyte Baby,no,8971
+item_41,Loulou Lollipop,no,1664
+item_41,Magnetic Me,no,4936
+item_41,Merino Kids,no,842
+item_41,Miles & Milan,no,231
+item_41,Juddlies,no,983
+item_41,Purebaby,no,787
+item_41,Silkberry Baby,no,962
+item_41,Organic Zoo,no,1448
+item_41,Burt's Bees Baby,yes,103
+item_41,Little Sleepies,yes,87
+item_41,Magnetic Me,yes,198
+item_41,Pip + Phee,no,505
+item_41,L'ovedbaby,no,187
+item_41,Iksplor,no,176
+item_41,Rosa & Blue,no,106
+item_41,Coccoli,no,152
+item_41,Merino Kids,yes,13
+item_41,Burt's Bees Baby,no,330
+item_41,Gerber,yes,139
+item_41,Loulou Lollipop,yes,4
+item_41,Kyte Baby,yes,75
+item_41,Finn and Emma,no,156
+item_41,Organic Zoo,unclear,3
+item_41,Kite,yes,24
+item_41,All The Small Tees,yes,2
+item_41,Konges Sløjd,yes,1
+item_41,Loulou Lollipop,unclear,2
+item_41,Copper Pearl,yes,7
+item_41,Copper Pearl,unclear,5
+item_41,Little Sleepies,unclear,6
+item_41,Burt's Bees Baby,unclear,1
+item_41,Gerber,unclear,7
+item_41,Kite,unclear,3
+item_41,Konges Sløjd,unclear,3
+item_41,Kyte Baby,unclear,3
+item_41,Magnetic Me,unclear,3
+item_41,Pip + Phee,yes,1
+item_41,All The Small Tees,unclear,1
+item_41,Iksplor,yes,1
+item_41,Organic Zoo,yes,2
+item_42,Copper Pearl,no,9602
+item_42,Kyte Baby,no,8943
+item_42,Little Dutch,no,7159
+item_42,Loulou Lollipop,no,5209
+item_42,Magnetic Me,no,14576
+item_42,Sleeping Baby,no,3553
+item_42,ErgoPouch,no,3426
+item_42,Goumi,no,6902
+item_42,KeaBabies,no,1464
+item_42,Kite,no,1084
+item_42,Petit Lem,no,2882
+item_42,Frugi,no,331
+item_42,L'ovedbaby,no,1174
+item_42,Hanna Andersson,no,1049
+item_42,Snugabye,no,613
+item_42,Emerson and Friends,no,543
+item_42,Carter's,no,419
+item_42,Carter's,yes,575
+item_42,Caden Lane,no,1205
+item_42,ZippyJamz,no,306
+item_42,Purebaby,no,1220
+item_42,Rosa & Blue,no,1208
+item_42,Perlimpinpin,no,83
+item_42,Magnetic Me,yes,142
+item_42,Coccoli,no,100
+item_42,1+ in the family,no,430
+item_42,Pip + Phee,no,154
+item_42,Kyte Baby,yes,151
+item_42,gunamuna,no,62
+item_42,1+ in the family,yes,6
+item_42,MARKLIEN,no,99
+item_42,Hanna Andersson,yes,106
+item_42,Sleeping Baby,yes,4
+item_42,Loulou Lollipop,yes,19
+item_42,Carter's,unclear,9
+item_42,Caden Lane,yes,20
+item_42,Emerson and Friends,yes,5
+item_42,gunamuna,yes,21
+item_42,Mushie,no,52
+item_42,Kite,yes,9
+item_42,Snugabye,yes,4
+item_42,Kyte Baby,unclear,15
+item_42,Goumi,yes,6
+item_42,Petit Lem,yes,9
+item_42,ZippyJamz,yes,11
+item_42,MARKLIEN,yes,3
+item_42,Petit Lem,unclear,4
+item_42,Hanna Andersson,unclear,4
+item_42,Perlimpinpin,yes,1
+item_42,Goumi,unclear,6
+item_42,Little Dutch,unclear,9
+item_42,Magnetic Me,unclear,5
+item_42,KeaBabies,yes,5
+item_42,Loulou Lollipop,unclear,2
+item_42,L'ovedbaby,yes,2
+item_42,Pip + Phee,yes,2
+item_42,ErgoPouch,yes,37
+item_42,L'ovedbaby,unclear,5
+item_42,Copper Pearl,unclear,2
+item_42,Snugabye,unclear,1
+item_42,Copper Pearl,yes,6
+item_42,Little Dutch,yes,2
+item_42,KeaBabies,unclear,1
+item_42,ErgoPouch,unclear,1
+item_43,Kyte Baby,no,4968
+item_43,L'ovedbaby,no,405
+item_43,Little Sleepies,no,4503
+item_43,Purebaby,no,7350
+item_43,Gerber,no,430
+item_43,Magnetic Me,no,4726
+item_43,Nest Designs,no,679
+item_43,Goumi,no,2100
+item_43,Petit Lem,no,270
+item_43,the OVer company,no,1018
+item_43,Liewood,no,2517
+item_43,1+ in the family,no,1355
+item_43,North Kinder,no,405
+item_43,Kite,no,662
+item_43,Belan.J,yes,1
+item_43,ZippyJamz,no,1073
+item_43,1+ in the family,yes,17
+item_43,Little Sleepies,yes,47
+item_43,Copper Pearl,no,394
+item_43,Belan.J,no,252
+item_43,Magnetic Me,yes,48
+item_43,Simple Seed Baby,yes,18
+item_43,Reiff,no,173
+item_43,Loulou Lollipop,no,923
+item_43,7 A.M Enfant,no,246
+item_43,Lassig,no,93
+item_43,OshKosh,no,357
+item_43,Bonds,no,125
+item_43,Rosa & Blue,no,487
+item_43,Gerber,yes,44
+item_43,In My Jammers,no,266
+item_43,Simple Seed Baby,no,262
+item_43,ZippyJamz,yes,5
+item_43,Lola & Taylor,no,71
+item_43,Walababy,no,96
+item_43,Loulou Lollipop,yes,5
+item_43,Kyte Baby,yes,36
+item_43,OshKosh,yes,19
+item_43,Bonds,yes,11
+item_43,Kyte Baby,unclear,2
+item_43,Purebaby,unclear,3
+item_43,Petit Lem,yes,1
+item_43,Loulou Lollipop,unclear,3
+item_43,Little Sleepies,unclear,1
+item_43,Magnetic Me,unclear,1
+item_43,In My Jammers,yes,4
+item_43,Gerber,unclear,1
+item_43,Nest Designs,yes,1
+item_43,Kite,yes,2
+item_43,Walababy,yes,6
+item_43,ZippyJamz,unclear,1
+item_44,Copper Pearl,no,1324
+item_44,Grass & Air,no,543
+item_44,L'ovedbaby,no,951
+item_44,Little Sleepies,no,2301
+item_44,Magnetic Me,no,1951
+item_44,Purebaby,no,501
+item_44,Beba Bean,no,779
+item_44,Therm,no,1189
+item_44,Liewood,no,695
+item_44,Buckle Me Baby Coats,no,1036
+item_44,7 A.M Enfant,no,206
+item_44,North Kinder,no,249
+item_44,Columbia,no,313
+item_44,Kyte Baby,no,579
+item_44,Mushie,no,82
+item_44,Konges Sløjd,no,195
+item_44,Kushies,no,85
+item_44,CaliKids,no,281
+item_44,Petit Lem,no,194
+item_44,Gerber,no,539
+item_44,Patagonia,no,457
+item_44,Reiff,no,114
+item_44,Pip + Phee,no,82
+item_44,Quincy Mae,no,73
+item_44,Swizz The Label,no,93
+item_44,Buckle Me Baby Coats,yes,21
+item_44,Therm,yes,1
+item_44,Patagonia,yes,22
+item_44,Columbia,yes,19
+item_44,Magnetic Me,yes,3
+item_44,Little Sleepies,yes,3
+item_44,7 A.M Enfant,yes,5
+item_44,CaliKids,unclear,1
+item_44,Copper Pearl,yes,1
+item_44,Buckle Me Baby Coats,unclear,1
+item_44,Magnetic Me,unclear,1
+item_44,Kushies,unclear,1
+item_44,Kyte Baby,unclear,1
+item_44,L'ovedbaby,unclear,1
+item_44,Beba Bean,yes,1
+item_45,Kyte Baby,no,7431
+item_45,Little Sleepies,no,3569
+item_45,Just Born,no,3945
+item_45,Pearhead,no,1837
+item_45,Kushies,no,3261
+item_45,7 A.M Enfant,no,861
+item_45,Kombi,no,1837
+item_45,Jan & Jul,no,822
+item_45,La Petite Ourse,no,2362
+item_45,Copper Pearl,no,677
+item_45,Done by Deer,no,751
+item_45,BINIBAMBA,no,691
+item_45,CaliKids,no,420
+item_45,EMU Australia,no,467
+item_45,Freshly Picked,no,686
+item_45,Gerber,no,499
+item_45,Grass & Air,no,925
+item_45,Heitmann,no,428
+item_45,Hunter,no,413
+item_45,Juddlies,no,416
+item_45,Kite,no,427
+item_45,L'ovedbaby,no,566
+item_45,Lassig,no,969
+item_45,Little Dutch,no,495
+item_45,Merino Kids,no,925
+item_45,Stonz,no,476
+item_45,Turtledove London,no,475
+item_45,Voksi,no,603
+item_45,Zutano,no,649
+item_45,Zutano,yes,85
+item_45,Kyte Baby,unclear,10
+item_45,Kyte Baby,yes,5
+item_45,La Petite Ourse,yes,12
+item_45,Little Sleepies,yes,14
+item_45,L'ovedbaby,yes,1
+item_45,Merino Kids,yes,2
+item_45,Gerber,yes,8
+item_45,La Petite Ourse,unclear,1
+item_45,Stonz,yes,6
+item_45,Jan & Jul,yes,2
+item_45,Kushies,unclear,2
+item_45,Freshly Picked,unclear,1
+item_45,Zutano,unclear,2
+item_45,7 A.M Enfant,yes,2
+item_46,7 A.M Enfant,no,310
+item_46,Goumi,no,1512
+item_46,BINIBAMBA,no,121
+item_46,CaliKids,no,1037
+item_46,Kyte Baby,no,300
+item_46,Perlimpinpin,no,354
+item_46,Burt's Bees Baby,no,201
+item_46,Magnetic Me,no,185
+item_46,Voksi,no,561
+item_46,Kombi,no,230
+item_46,Elodie Details,no,209
+item_46,Jan & Jul,no,45
+item_46,Zoocchini,no,77
+item_46,Magnetic Me,yes,6
+item_46,Gerber,no,86
+item_46,Nano,no,28
+item_46,Pip + Phee,no,83
+item_46,7 A.M Enfant,yes,1
+item_46,Kyte Baby,yes,1
+item_46,Burt's Bees Baby,yes,5
+item_46,Gerber,yes,2
+item_46,Goumi,yes,5
+item_47,Copper Pearl,no,19492
+item_47,HALO,no,11803
+item_47,Kyte Baby,no,10201
+item_47,Little Unicorn,no,16988
+item_47,SwaddleMe by Ingenuity,no,26181
+item_47,Tommee Tippee,no,9318
+item_47,Happiest Baby,no,17931
+item_47,Little Sleepies,no,21078
+item_47,Nanit,no,4716
+item_47,SwaddleDesigns,no,6721
+item_47,Nest Designs,no,3545
+item_47,embé,no,12695
+item_47,Gooselings,no,9064
+item_47,Avery Row,no,5433
+item_47,Lassig,no,2347
+item_47,Momcozy,no,12759
+item_47,Etta Loves,no,3508
+item_47,Love to Dream,no,2476
+item_47,Magnetic Me,no,4164
+item_47,BIBS,no,640
+item_47,KeaBabies,no,3088
+item_47,Sleeping Baby,no,8615
+item_47,Dreamland Baby,no,1301
+item_47,Loulou Lollipop,no,9565
+item_47,Mama Coco,no,740
+item_47,WildBird,no,520
+item_47,Comfy Cubs,no,1707
+item_47,Purebaby,no,1933
+item_47,Lulujo,no,1096
+item_47,HALO,yes,2503
+item_47,Love to Dream,yes,2999
+item_47,aden + anais,no,3938
+item_47,Stokke,no,1406
+item_47,bbluv,no,1155
+item_47,Snuggle Me,no,1791
+item_47,Little Unicorn,unclear,10
+item_47,Milk Snob,no,1193
+item_47,Solly Baby,no,1477
+item_47,Crane,no,763
+item_47,Pip + Phee,no,325
+item_47,I Am Baby,no,365
+item_47,MARKLIEN,no,206
+item_47,Mushie,no,1990
+item_47,Perlimpinpin,no,207
+item_47,Rosa & Blue,no,266
+item_47,ErgoPouch,no,202
+item_47,Babyletto,no,57
+item_47,Pehr,no,592
+item_47,Charlie Crane,no,22
+item_47,Jollein,no,52
+item_47,Kaiya Baby,no,375
+item_47,Little Dutch,no,551
+item_47,Living Textiles,no,44
+item_47,Lolli Living,no,589
+item_47,Rookie Humans,no,180
+item_47,The Ollie World,no,147
+item_47,Tiny Twinkle,no,687
+item_47,SwaddleDesigns,yes,173
+item_47,Happiest Baby,yes,881
+item_47,ErgoPouch,yes,168
+item_47,Etta Loves,yes,125
+item_47,Snuggle Me,yes,60
+item_47,Kyte Baby,yes,256
+item_47,Little Unicorn,yes,76
+item_47,SwaddleMe by Ingenuity,yes,238
+item_47,Momcozy,yes,38
+item_47,The Ollie World,yes,258
+item_47,Loulou Lollipop,yes,132
+item_47,Little Sleepies,unclear,15
+item_47,SwaddleDesigns,unclear,13
+item_47,Dreamland Baby,yes,167
+item_47,Happiest Baby,unclear,14
+item_47,Nanit,yes,74
+item_47,Nest Designs,yes,4
+item_47,embé,yes,27
+item_47,Copper Pearl,yes,40
+item_47,Momcozy,unclear,8
+item_47,SwaddleMe by Ingenuity,unclear,30
+item_47,Lulujo,yes,3
+item_47,Lolli Living,yes,21
+item_47,aden + anais,yes,39
+item_47,Solly Baby,yes,26
+item_47,Tommee Tippee,yes,40
+item_47,Comfy Cubs,yes,16
+item_47,Jollein,yes,1
+item_47,The Ollie World,unclear,2
+item_47,Sleeping Baby,yes,25
+item_47,Copper Pearl,unclear,4
+item_47,Gooselings,unclear,3
+item_47,embé,unclear,2
+item_47,Etta Loves,unclear,4
+item_47,KeaBabies,yes,42
+item_47,HALO,unclear,6
+item_47,Love to Dream,unclear,14
+item_47,Snuggle Me,unclear,1
+item_47,Stokke,yes,3
+item_47,Magnetic Me,yes,12
+item_47,Little Sleepies,yes,63
+item_47,Loulou Lollipop,unclear,6
+item_47,Kyte Baby,unclear,11
+item_47,bbluv,yes,1
+item_47,Avery Row,yes,2
+item_47,Dreamland Baby,unclear,3
+item_47,BIBS,yes,1
+item_47,Tommee Tippee,unclear,2
+item_47,Mama Coco,yes,11
+item_47,Lolli Living,unclear,1
+item_47,Kaiya Baby,yes,3
+item_47,Nanit,unclear,2
+item_47,Comfy Cubs,unclear,1
+item_47,WildBird,yes,2
+item_47,Crane,yes,1
+item_47,Perlimpinpin,yes,4
+item_47,Mushie,yes,2
+item_47,Tiny Twinkle,yes,1
+item_47,Solly Baby,unclear,1
+item_47,Gooselings,yes,1
+item_47,KeaBabies,unclear,1
+item_47,MARKLIEN,yes,1
+item_47,Milk Snob,yes,1
+item_47,Little Dutch,yes,1
+item_49,7 A.M Enfant,no,72
+item_49,Kombi,no,93
+item_49,Kyte Baby,no,897
+item_49,Little Sleepies,no,980
+item_49,Purebaby,no,214
+item_49,CaliKids,no,183
+item_49,Juddlies,no,45
+item_49,Little Unicorn,no,503
+item_49,Mushie,no,47
+item_49,Nano,no,36
+item_49,Jan & Jul,no,122
+item_49,KeaBabies,no,102
+item_49,Headster Kids,no,75
+item_49,Pip + Phee,no,42
+item_49,1+ in the family,no,52
+item_49,Babyfied Apparel,no,33
+item_49,Bedford Road,no,29
+item_49,BinkyBro,no,24
+item_49,Elodie Details,no,108
+item_49,Herschel,no,35
+item_49,Liewood,no,27
+item_49,Loulou Lollipop,no,51
+item_49,Merino Kids,no,37
+item_49,Stonz,no,37
+item_49,Kyte Baby,yes,2
+item_49,Jan & Jul,yes,1
+item_49,Kyte Baby,unclear,2
+item_50,Kyte Baby,no,2744
+item_50,Little Sleepies,no,1663
+item_50,Gerber,no,986
+item_50,Colored Organics,no,430
+item_50,Juddlies,no,404
+item_50,Magnetic Me,no,416
+item_50,Nest Designs,no,565
+item_50,Perlimpinpin,no,413
+item_50,Kyte Baby,unclear,2
+item_50,Magnetic Me,yes,2
+item_50,Kyte Baby,yes,2
+item_51,Bobbie,no,861
+item_51,CaliKids,no,348
+item_51,Headster Kids,no,132
+item_51,Konges Sløjd,no,386
+item_51,Liewood,no,554
+item_51,Petit Lem,no,78
+item_51,WildBird,no,79
+item_51,Lassig,no,302
+item_51,Zoocchini,no,307
+item_51,Babiators,no,103
+item_51,Bobbie,yes,1
+item_51,Jan & Jul,yes,11
+item_51,Current Tyed,no,77
+item_51,Jan & Jul,no,107
+item_51,Patagonia,no,82
+item_51,Magnetic Me,no,59
+item_51,Elodie Details,no,52
+item_51,FlapJackKids,no,54
+item_51,Honeysuckle,no,53
+item_51,Nano,no,70
+item_51,Stonz,no,60
+item_51,CaliKids,unclear,1
+item_51,Honeysuckle,yes,3
+item_51,Magnetic Me,yes,1
+item_51,Babiators,yes,1
+item_51,Patagonia,yes,3
+item_52,1+ in the family,no,217
+item_52,Copper Pearl,no,1181
+item_52,La Petite Ourse,no,5832
+item_52,Little Sleepies,no,4559
+item_52,Magnetic Me,no,4399
+item_52,Gerber,no,539
+item_52,All The Small Tees,no,2491
+item_52,Bobbie,no,1345
+item_52,CaliKids,no,153
+item_52,Finn and Emma,no,1286
+item_52,Kidcentral Essentials,no,126
+item_52,Kyte Baby,no,3034
+item_52,Lassig,no,195
+item_52,Liewood,no,521
+item_52,Little Dutch,no,931
+item_52,Nest Designs,no,112
+item_52,Quincy Mae,no,188
+item_52,Stonz,no,509
+item_52,Kyte Baby,unclear,1
+item_52,Gerber,yes,12
+item_52,1+ in the family,yes,9
+item_52,Magnetic Me,yes,1
+item_52,All The Small Tees,yes,1
+item_52,Kyte Baby,yes,2
+item_52,Little Sleepies,yes,2
+item_52,La Petite Ourse,yes,3
+item_52,Finn and Emma,yes,1
+item_53,1+ in the family,no,326
+item_53,Kite,no,1824
+item_53,Kyte Baby,no,5276
+item_53,Copper Pearl,no,4332
+item_53,L'ovedbaby,no,1244
+item_53,Little Sleepies,no,3972
+item_53,Magnetic Me,no,2371
+item_53,Gerber,no,1412
+item_53,Tuffo,no,558
+item_53,Reiff,no,393
+item_53,7 A.M Enfant,no,322
+item_53,Coccoli,no,311
+item_53,Lassig,no,194
+item_53,Loulou Lollipop,no,313
+item_53,Mushie,no,325
+item_53,Petit Lem,no,324
+item_53,Pip + Phee,no,227
+item_53,1+ in the family,yes,14
+item_53,Magnetic Me,yes,7
+item_53,Little Sleepies,yes,5
+item_53,Gerber,yes,33
+item_53,Kyte Baby,yes,6
+item_53,Gerber,unclear,1
+item_53,Magnetic Me,unclear,1
+item_53,Kyte Baby,unclear,2
+item_53,Reiff,yes,1
+item_53,L'ovedbaby,yes,1
+item_53,Kite,yes,1
+item_56,FridaBaby,no,3106
+item_56,Haakaa,no,427
+item_56,Momcozy,no,690
+item_56,Safety 1st,no,2210
+item_56,Tommee Tippee,no,197
+item_56,bbluv,no,1284
+item_56,Haakaa,yes,119
+item_56,FridaBaby,yes,318
+item_56,FridaBaby,unclear,32
+item_56,bbluv,yes,3
+item_56,Tommee Tippee,yes,16
+item_56,Safety 1st,yes,26
+item_56,Momcozy,yes,47
+item_56,Safety 1st,unclear,2
+item_56,bbluv,unclear,5
+item_56,Momcozy,unclear,2
+item_56,Tommee Tippee,unclear,1
+item_57,Braun,no,543
+item_57,FridaBaby,no,1795
+item_57,Momcozy,no,1007
+item_57,Motorola,no,292
+item_57,Safety 1st,no,245
+item_57,Tommee Tippee,no,590
+item_57,VAVA,no,188
+item_57,bbluv,no,545
+item_57,bbluv,yes,3
+item_57,Tommee Tippee,yes,12
+item_57,FridaBaby,yes,99
+item_57,Tommee Tippee,unclear,1
+item_57,Braun,yes,19
+item_57,bbluv,unclear,2
+item_57,Safety 1st,yes,7
+item_57,Motorola,yes,1
+item_57,Momcozy,unclear,2
+item_57,FridaBaby,unclear,7
+item_57,Momcozy,yes,7
+item_57,VAVA,yes,2
+item_60,Mushie,no,247
+item_60,Safety 1st,no,152
+item_60,FridaBaby,yes,156
+item_60,Haakaa,no,147
+item_60,oogiebear,no,44
+item_60,FridaBaby,no,40
+item_60,Kokoso,no,44
+item_60,Baja Baby,no,22
+item_60,Kyte Baby,no,22
+item_60,Safety 1st,yes,4
+item_60,Haakaa,yes,1
+item_60,Safety 1st,unclear,1
+item_61,Itzy Ritzy,no,6460
+item_61,Tommee Tippee,no,18308
+item_61,Wubbanub,yes,43
+item_61,BIBS,no,18598
+item_61,Baby Works,no,17161
+item_61,Bella Tunno,no,1277
+item_61,Chicco,no,1054
+item_61,Curaprox,no,898
+item_61,Doddle & Co,no,1440
+item_61,Dr. Brown's,no,10234
+item_61,Elodie Details,no,2662
+item_61,Emulait,no,893
+item_61,FRIGG,no,10097
+item_61,Hevea,no,8829
+item_61,MAM,no,4931
+item_61,Milk Snob,no,3901
+item_61,Ninni Co.,no,911
+item_61,Nippii,no,2484
+item_61,Philips Avent,no,2394
+item_61,Pigeon,no,929
+item_61,Ryan & Rose,no,1918
+item_61,Soothe Beginnings,no,6824
+item_61,Suavinex,no,1250
+item_61,Wubbanub,no,901
+item_61,Tommee Tippee,yes,396
+item_61,Philips Avent,yes,489
+item_61,Soothe Beginnings,yes,32
+item_61,BIBS,yes,191
+item_61,MAM,yes,385
+item_61,Dr. Brown's,yes,322
+item_61,Itzy Ritzy,yes,58
+item_61,Pigeon,yes,21
+item_61,Chicco,yes,7
+item_61,Ninni Co.,yes,108
+item_61,Hevea,yes,2
+item_61,FRIGG,yes,33
+item_61,MAM,unclear,1
+item_61,Tommee Tippee,unclear,11
+item_61,Baby Works,unclear,2
+item_61,Curaprox,yes,4
+item_61,Ryan & Rose,yes,8
+item_61,BIBS,unclear,4
+item_61,FRIGG,unclear,1
+item_61,Emulait,yes,2
+item_61,Bella Tunno,yes,1
+item_61,Dr. Brown's,unclear,2
+item_61,Milk Snob,yes,2
+item_61,Suavinex,yes,12
+item_61,Nippii,yes,3
+item_61,Philips Avent,unclear,2
+item_61,Hevea,unclear,2
+item_61,Baby Works,yes,1
+item_61,Ninni Co.,unclear,1
+item_62,Dr. Brown's,no,563
+item_62,FridaBaby,no,989
+item_62,Mushie,no,1237
+item_62,The Brushies,no,1513
+item_62,Haakaa,no,454
+item_62,Malarkey Kids,no,646
+item_62,Momcozy,no,520
+item_62,Jack N' Jill,no,336
+item_62,Green Sprouts,no,84
+item_62,Itzy Ritzy,no,102
+item_62,Jordan,no,262
+item_62,Liewood,no,41
+item_62,MAM,no,166
+item_62,Nuby,no,396
+item_62,Ubbi,no,221
+item_62,bbluv,no,215
+item_62,ezpz,no,236
+item_62,oogiebear,no,263
+item_62,Dr. Brown's,yes,43
+item_62,Haakaa,yes,4
+item_62,Mushie,unclear,2
+item_62,FridaBaby,yes,25
+item_62,Nuby,yes,8
+item_62,FridaBaby,unclear,3
+item_62,oogiebear,yes,1
+item_62,Jack N' Jill,unclear,1
+item_62,Jordan,yes,2
+item_62,Haakaa,unclear,1
+item_62,Itzy Ritzy,unclear,1
+item_62,Liewood,unclear,1
+item_62,Ubbi,unclear,1
+item_62,bbluv,unclear,1
+item_62,ezpz,unclear,1
+item_62,MAM,yes,1
+item_62,bbluv,yes,3
+item_62,Mushie,yes,1
+item_62,Momcozy,yes,1
+item_62,MAM,unclear,1
+item_62,The Brushies,yes,1
+item_62,Jack N' Jill,yes,1
+item_63,Panadol,no,5352
+item_63,TYLENOL,yes,8346
+item_63,Little Remedies,no,2014
+item_63,Dymadon,no,2655
+item_63,Calpol,no,365
+item_63,Genexa,yes,76
+item_63,TYLENOL,no,174
+item_63,Calpol,yes,111
+item_63,Genexa,no,81
+item_63,Panadol,yes,46
+item_63,Dymadon,yes,2
+item_63,Little Remedies,yes,13
+item_63,TYLENOL,unclear,1
+item_63,Panadol,unclear,1
+item_64,FridaBaby,no,2204
+item_64,Little Remedies,no,1910
+item_64,Stérimar,no,1670
+item_64,Boogie,yes,142
+item_64,FridaBaby,yes,254
+item_64,Arm & Hammer,yes,7
+item_64,Boogie,no,404
+item_64,Arm & Hammer,no,183
+item_64,hydraSense,no,331
+item_64,Little Remedies,yes,61
+item_64,Stérimar,unclear,5
+item_64,Little Remedies,unclear,23
+item_64,FridaBaby,unclear,47
+item_64,Boogie,unclear,5
+item_64,hydraSense,yes,15
+item_64,Stérimar,yes,9
+item_64,hydraSense,unclear,1
+item_65,4moms,no,2812
+item_65,Avionaut,no,1726
+item_65,Axkid,no,6212
+item_65,BOB Gear,no,2045
+item_65,Baby Jogger,no,1937
+item_65,Baby Trend,no,3166
+item_65,BeSafe,no,5163
+item_65,Britax,no,4664
+item_65,Britax Römer,no,11029
+item_65,Chicco,no,3129
+item_65,Clek,no,6751
+item_65,Cosco,no,1407
+item_65,Cybex,no,17236
+item_65,Evenflo,no,16952
+item_65,Graco,no,6958
+item_65,Joie,no,12529
+item_65,Loopie,no,1124
+item_65,Maxi-Cosi,no,15485
+item_65,Mountain Buggy,no,1732
+item_65,Nuna,no,2602
+item_65,PEG,no,1708
+item_65,Romer,no,1424
+item_65,RyRy Compact,no,1812
+item_65,Safety 1st,no,4190
+item_65,Thule,no,8367
+item_65,UPPAbaby,no,3224
+item_65,babyark,no,2357
+item_65,iCandy,no,1610
+item_65,nachfolger,no,1116
+item_65,Graco,yes,1890
+item_65,Britax,yes,295
+item_65,Britax Römer,yes,129
+item_65,4moms,unclear,8
+item_65,Britax,unclear,29
+item_65,Cybex,unclear,22
+item_65,Evenflo,unclear,42
+item_65,Graco,unclear,32
+item_65,Joie,unclear,20
+item_65,Baby Jogger,yes,83
+item_65,Nuna,yes,1131
+item_65,Maxi-Cosi,yes,289
+item_65,Cosco,yes,409
+item_65,Cybex,yes,269
+item_65,Evenflo,yes,1124
+item_65,UPPAbaby,yes,530
+item_65,Joie,yes,221
+item_65,Chicco,yes,822
+item_65,Thule,yes,11
+item_65,Britax Römer,unclear,40
+item_65,BOB Gear,unclear,5
+item_65,UPPAbaby,unclear,23
+item_65,Clek,yes,114
+item_65,Chicco,unclear,18
+item_65,Cosco,unclear,5
+item_65,Maxi-Cosi,unclear,70
+item_65,4moms,yes,8
+item_65,Safety 1st,yes,76
+item_65,PEG,yes,13
+item_65,Avionaut,yes,7
+item_65,BeSafe,yes,13
+item_65,Axkid,yes,18
+item_65,Baby Trend,yes,46
+item_65,Axkid,unclear,8
+item_65,Nuna,unclear,7
+item_65,Baby Trend,unclear,11
+item_65,Safety 1st,unclear,4
+item_65,Mountain Buggy,yes,3
+item_65,nachfolger,yes,3
+item_65,Clek,unclear,7
+item_65,Thule,unclear,6
+item_65,iCandy,unclear,4
+item_65,nachfolger,unclear,2
+item_65,babyark,yes,2
+item_65,BeSafe,unclear,3
+item_65,Baby Jogger,unclear,3
+item_65,Mountain Buggy,unclear,1
+item_65,BOB Gear,yes,2
+item_65,Romer,yes,3
+item_65,Avionaut,unclear,1
+item_65,RyRy Compact,unclear,1
+item_65,Loopie,yes,2
+item_66,Bumbleride,no,2096
+item_66,Chicco,no,5552
+item_66,Joie,no,5176
+item_66,Strolee,no,36201
+item_66,Britax,no,3317
+item_66,Dream On Me,no,2375
+item_66,Mompush,no,22356
+item_66,Cybex,no,14940
+item_66,Maxi-Cosi,no,21739
+item_66,Stokke,no,20362
+item_66,Bugaboo,no,6787
+item_66,Momcozy,no,16739
+item_66,Silver Cross,no,5833
+item_66,Thule,no,12702
+item_66,Evenflo,no,18287
+item_66,PEG,no,2692
+item_66,Valco Baby,no,5293
+item_66,Larktale,no,2288
+item_66,UPPAbaby,no,5001
+item_66,BOB Gear,no,4904
+item_66,Bc Babycare,no,2632
+item_66,Loopie,no,947
+item_66,Joolz,no,5790
+item_66,Kolcraft,no,2428
+item_66,Ergobaby,no,1212
+item_66,Hauck,no,2835
+item_66,Redsbaby,no,562
+item_66,WonderFold,no,2460
+item_66,Elodie Details,no,2676
+item_66,iCandy,no,3341
+item_66,Graco,no,12384
+item_66,Guzzie & Guss,no,5372
+item_66,Mockingbird,no,4818
+item_66,Nuna,no,5178
+item_66,Baby Jogger,no,2728
+item_66,Veer,no,903
+item_66,Diono,no,839
+item_66,Joolz,yes,396
+item_66,Mountain Buggy,no,1883
+item_66,Phil & Teds,no,772
+item_66,Stokke,unclear,19
+item_66,Mamas & Papas,no,384
+item_66,Nuna,yes,1338
+item_66,Bellini,no,1941
+item_66,Romer,no,2152
+item_66,UPPAbaby,yes,3307
+item_66,Baby Jogger,yes,412
+item_66,Graco,yes,1202
+item_66,Evenflo,yes,573
+item_66,4moms,no,1025
+item_66,VeniceChild,no,584
+item_66,WonderFold,yes,23
+item_66,Zoe,yes,62
+item_66,Ingenuity,no,1236
+item_66,Ergobaby,yes,205
+item_66,BabaBing,no,306
+item_66,Babyzen,no,715
+item_66,Bombi,no,130
+item_66,Britax Römer,no,228
+item_66,Joovy,no,99
+item_66,Munchkin,no,385
+item_66,Zoe,no,94
+item_66,gb,no,361
+item_66,smarTrike,no,790
+item_66,Cybex,yes,294
+item_66,Joie,yes,222
+item_66,BOB Gear,yes,262
+item_66,Bugaboo,yes,623
+item_66,Stokke,yes,156
+item_66,Strolee,yes,25
+item_66,Evenflo,unclear,12
+item_66,Thule,yes,207
+item_66,Babyzen,yes,172
+item_66,Bumbleride,yes,63
+item_66,Diono,yes,14
+item_66,Dream On Me,yes,6
+item_66,Momcozy,yes,71
+item_66,Valco Baby,yes,54
+item_66,Bombi,yes,60
+item_66,Britax,yes,66
+item_66,Mockingbird,yes,503
+item_66,Veer,yes,24
+item_66,Chicco,yes,914
+item_66,Graco,unclear,16
+item_66,Munchkin,yes,12
+item_66,gb,yes,78
+item_66,Ingenuity,yes,28
+item_66,Valco Baby,unclear,4
+item_66,Mountain Buggy,yes,64
+item_66,Mompush,yes,155
+item_66,Maxi-Cosi,yes,223
+item_66,UPPAbaby,unclear,31
+item_66,Nuna,unclear,8
+item_66,Maxi-Cosi,unclear,25
+item_66,Baby Jogger,unclear,15
+item_66,Silver Cross,yes,90
+item_66,PEG,yes,33
+item_66,Kolcraft,yes,8
+item_66,iCandy,yes,11
+item_66,4moms,yes,23
+item_66,Loopie,yes,8
+item_66,Phil & Teds,yes,9
+item_66,Bc Babycare,yes,2
+item_66,Momcozy,unclear,11
+item_66,Joovy,yes,16
+item_66,iCandy,unclear,3
+item_66,Redsbaby,yes,8
+item_66,Mockingbird,unclear,4
+item_66,Ingenuity,unclear,6
+item_66,Bumbleride,unclear,2
+item_66,Phil & Teds,unclear,2
+item_66,4moms,unclear,3
+item_66,Babyzen,unclear,2
+item_66,Cybex,unclear,6
+item_66,Diono,unclear,1
+item_66,Mamas & Papas,unclear,2
+item_66,gb,unclear,1
+item_66,Larktale,yes,6
+item_66,Joolz,unclear,3
+item_66,BOB Gear,unclear,3
+item_66,Mamas & Papas,yes,8
+item_66,Chicco,unclear,4
+item_66,Hauck,yes,5
+item_66,Bugaboo,unclear,5
+item_66,Bellini,yes,22
+item_66,Silver Cross,unclear,2
+item_66,Strolee,unclear,2
+item_66,Mompush,unclear,3
+item_66,Thule,unclear,1
+item_66,VeniceChild,yes,4
+item_66,Guzzie & Guss,unclear,2
+item_66,Guzzie & Guss,yes,2
+item_66,smarTrike,yes,1
+item_66,Britax Römer,yes,2
+item_66,Joie,unclear,1
+item_66,Ergobaby,unclear,1
+item_66,WonderFold,unclear,1
+item_67,BabyBjörn,no,3734
+item_67,Boppy,no,2531
+item_67,Copper Pearl,no,2042
+item_67,Tula,no,9288
+item_67,Momcozy,no,10543
+item_67,Solly Baby,no,12347
+item_67,Kinderpack,no,2465
+item_67,WildBird,no,1741
+item_67,Cybex,no,3254
+item_67,Neko Slings,no,1526
+item_67,Sakura Bloom,no,983
+item_67,Qookie,yes,3
+item_67,MARKLIEN,no,1477
+item_67,Qookie,no,1074
+item_67,Infantino,no,3686
+item_67,Tushbaby,no,3241
+item_67,Lillebaby,no,957
+item_67,Moby Wrap,no,2028
+item_67,Weego,no,967
+item_67,Ergobaby,no,1871
+item_67,Lalabu,no,1522
+item_67,Chicco,no,702
+item_67,Konny,no,875
+item_67,Najell,no,1540
+item_67,Gaia Baby,no,1200
+item_67,Mountain Buggy,no,498
+item_67,Carifit,no,430
+item_67,Bc Babycare,no,1710
+item_67,Oscha,yes,15
+item_67,Ergobaby,yes,774
+item_67,Solly Baby,yes,169
+item_67,Tula,yes,189
+item_67,Tushbaby,yes,238
+item_67,Artipoppe,yes,145
+item_67,Boppy,yes,35
+item_67,Cybex,yes,11
+item_67,Flybaby,no,424
+item_67,Chekoh,no,858
+item_67,KeaBabies,no,883
+item_67,BabyBjörn,yes,455
+item_67,Nuna,no,390
+item_67,Stokke,no,469
+item_67,Najell,yes,9
+item_67,Stokke,yes,14
+item_67,BabyBjörn,unclear,15
+item_67,WildBird,yes,166
+item_67,CuddleBug,no,584
+item_67,Izmi,no,698
+item_67,Moby Wrap,yes,117
+item_67,Mushie,no,576
+item_67,Infantino,unclear,7
+item_67,Redsbaby,no,686
+item_67,hope&plum,yes,107
+item_67,hope&plum,no,874
+item_67,Itzy Ritzy,no,735
+item_67,Mimosa,no,495
+item_67,MiaMily,no,704
+item_67,Artipoppe,no,349
+item_67,Baby K'tan,no,665
+item_67,Babymoov,no,507
+item_67,Bambora,no,383
+item_67,Beco,no,339
+item_67,Didymos,no,354
+item_67,GOOSEKET,no,364
+item_67,Girasol,no,340
+item_67,MEC,no,341
+item_67,Oscha,no,1022
+item_67,Phil & Teds,no,345
+item_67,Portier,no,337
+item_67,Senarah,no,364
+item_67,Voksi,no,461
+item_67,manduca,no,333
+item_67,Momcozy,yes,220
+item_67,Nuna,yes,39
+item_67,Flybaby,yes,1
+item_67,Chicco,yes,41
+item_67,Sakura Bloom,yes,17
+item_67,Neko Slings,yes,4
+item_67,Infantino,yes,92
+item_67,Konny,yes,13
+item_67,Ergobaby,unclear,3
+item_67,Lillebaby,yes,37
+item_67,Baby K'tan,yes,16
+item_67,Kinderpack,yes,3
+item_67,Beco,yes,8
+item_67,MiaMily,yes,4
+item_67,Moby Wrap,unclear,12
+item_67,Didymos,yes,11
+item_67,manduca,unclear,2
+item_67,Tula,unclear,10
+item_67,Artipoppe,unclear,1
+item_67,Beco,unclear,1
+item_67,Redsbaby,unclear,2
+item_67,KeaBabies,yes,14
+item_67,Weego,yes,2
+item_67,Bc Babycare,yes,7
+item_67,Chekoh,yes,1
+item_67,Redsbaby,yes,1
+item_67,Momcozy,unclear,5
+item_67,Solly Baby,unclear,5
+item_67,Girasol,yes,2
+item_67,Itzy Ritzy,yes,1
+item_67,Boppy,unclear,1
+item_67,Lalabu,yes,2
+item_67,Mimosa,yes,1
+item_67,manduca,yes,3
+item_67,GOOSEKET,yes,4
+item_67,Senarah,yes,3
+item_67,hope&plum,unclear,2
+item_67,Tushbaby,unclear,1
+item_67,WildBird,unclear,1
+item_67,Chekoh,unclear,1
+item_67,Izmi,unclear,1
+item_67,Chicco,unclear,1
+item_67,CuddleBug,yes,3
+item_67,KeaBabies,unclear,1
+item_67,Mountain Buggy,yes,1
+item_67,Stokke,unclear,2
+item_67,Portier,yes,2
+item_67,Izmi,yes,2
+item_67,Bambora,yes,2
+item_67,MEC,unclear,1
+item_67,Mushie,yes,1
+item_68,4moms,no,12754
+item_68,Babocush,no,1163
+item_68,Bright Starts,no,4950
+item_68,Fisher-Price,yes,247
+item_68,Graco,no,3689
+item_68,HappyGira,no,2005
+item_68,Jool Baby,no,966
+item_68,Momcozy,no,2816
+item_68,Ingenuity,no,12833
+item_68,BabyBjörn,no,6106
+item_68,Boon,no,1107
+item_68,Ergobaby,no,2538
+item_68,Flyboss,no,1126
+item_68,Maxi-Cosi,no,2417
+item_68,Stokke,no,1522
+item_68,UPPAbaby,no,2431
+item_68,Fisher-Price,no,6615
+item_68,Silver Cross,no,971
+item_68,Charlie Crane,no,1463
+item_68,Cybex,no,1871
+item_68,Bugaboo,no,125
+item_68,BabyBjörn,yes,3014
+item_68,Nuna,no,2348
+item_68,Munchkin,no,210
+item_68,Snuggle Me,no,409
+item_68,Ingenuity,yes,79
+item_68,Ergobaby,yes,144
+item_68,Maxi-Cosi,yes,78
+item_68,Graco,yes,314
+item_68,UPPAbaby,yes,20
+item_68,4moms,yes,155
+item_68,Nuna,yes,56
+item_68,Snuggle Me,yes,115
+item_68,Bugaboo,yes,7
+item_68,Ingenuity,unclear,25
+item_68,Momcozy,yes,32
+item_68,Newton Baby,no,143
+item_68,Munchkin,yes,26
+item_68,Bright Starts,yes,39
+item_68,Snuggle Me,unclear,3
+item_68,4moms,unclear,58
+item_68,Stokke,yes,21
+item_68,Jool Baby,yes,4
+item_68,Fisher-Price,unclear,17
+item_68,Doomoo,no,4
+item_68,BabyBjörn,unclear,25
+item_68,Graco,unclear,3
+item_68,Cybex,yes,12
+item_68,Newton Baby,yes,3
+item_68,Boon,unclear,2
+item_68,Maxi-Cosi,unclear,2
+item_68,UPPAbaby,unclear,4
+item_68,Ergobaby,unclear,4
+item_68,Boon,yes,9
+item_68,Stokke,unclear,3
+item_68,Babocush,yes,3
+item_68,HappyGira,yes,2
+item_68,Nuna,unclear,2
+item_68,Momcozy,unclear,1
+item_68,Flyboss,yes,5
+item_68,Bright Starts,unclear,2
+item_68,Jool Baby,unclear,1
+item_68,Charlie Crane,yes,1

@@ -1,0 +1,15 @@
+{
+  "at": 1795717195.7207768,
+  "backup": "/home/baby/elephant-category-pilot/brand-sentiment-20261125/ownership-v7-backup-1795717165",
+  "original_rows": 30616,
+  "original_neutrals": 12899,
+  "original_digest": "058543e2e539816ed49d1316002354532b58e2f3a4d6216f6b8caaeb6a651c4d",
+  "preserved_original_digest": "058543e2e539816ed49d1316002354532b58e2f3a4d6216f6b8caaeb6a651c4d",
+  "worker_sha256": "5cad2268ee41439898021a0ee08d17ee5a2a4c178f4b3bbb55bf81b21f0bcca9",
+  "rubric_sha256": "8cc9f76a67e239a73475d6c44c7e3b69e528af83d705e20024bd7ecf297a8fa7",
+  "reporting_view": "effective_result",
+  "revisions_table": "ownership_revision",
+  "scope": "Reprocess historical neutral results only; new incoming matches use new ownership rule; other historical labels preserved.",
+  "runtime": "NVFP4 MLP, BF16 full vocabulary head unchanged",
+  "pilot_limitations": "Known upstream mismatches and sentiment errors; user authorized rollout after report."
+}

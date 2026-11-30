@@ -1,0 +1,45 @@
+{
+  "checked_at": 1795720292.2711067,
+  "audit": {
+    "fresh_reviews": 32,
+    "judgments": {
+      "sentiment_error": 5,
+      "supported": 14,
+      "questionable": 3,
+      "upstream_mismatch": 10
+    },
+    "limitation": "Stratified labels/categories; not corpus accuracy."
+  },
+  "progress": {
+    "stage": "snapshot_complete",
+    "mode": "full",
+    "total": 30987,
+    "completed": 30987,
+    "updated": 1795720232.7102551
+  },
+  "completed": 30987,
+  "snapshot_reviews": 30987,
+  "distinct_comments": 23181,
+  "missing_snapshot_keys": 0,
+  "extra_result_keys": 0,
+  "original_rows_changed": 0,
+  "original_neutrals_pending": 0,
+  "revision_labels": {
+    "mixed": 6,
+    "negative": 584,
+    "neutral": 3679,
+    "positive": 8529,
+    "unclear": 101
+  },
+  "cohorts": [
+    [
+      "published-nvfp4-mlp-49a6902-fused-bf16-fullhead-sentiment-v6-supplied-match-no-gate",
+      17717
+    ],
+    [
+      "published-nvfp4-mlp-49a6902-ownership-production-v7-fullhead",
+      13270
+    ]
+  ],
+  "hashes_match": true
+}
