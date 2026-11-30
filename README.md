@@ -1,6 +1,58 @@
-# Elephant: baby-product brand and sentiment results
+# Elephant & Astra: baby-product brand and sentiment results
 
-Final aggregate results from a 60-category baby-product comment analysis. The pipeline first identified brands within a supplied category, then classified sentiment toward each accepted brand/category match.
+Dataset and retrieval 
+1. Started with 2,778,559 comments from r/NewParents - the date range is from July 2023 - November 2026
+2. 2,761,277 comments were eligible after excluding removed/empty content
+3. Used text-based matching and semantic search in python with BAAI/bge-base-en-v1.5 embeddings to find potential discussion across 68 product types
+4. After text based matching and semantic search - left with 902,653 unique comments
+   
+Product identification
+1. Processed all 902,653 candidates with the Elephant-1 decision model locally on NVIDIA DGX Spark
+2. Elephant confirmed at least one product type mention in 537,324 comments
+3. The other 365,329 had no confirmed product type
+
+Brand identification 
+1. Selected 60 categories for final brand analysis because the rest has less than 6 matches, covering 532,644 unique comments
+2. Because comments could discuss multiple categories, this created 738,790 category/comment pairs
+3. Catalog contained 1,536 brand/category entries representing 655 distinct brands
+4. Accepted 123,908 brand/category matches across 90,682 unique comments
+5. Remaining 441,962 comments in selected scope had no accepted brand matches. It could be we didn't have identified brand, brands outside the catalog, model misses.
+   
+Sentiment classification 
+1. A second DGX Spark classified sentiment towards each accepted brand/category match as positive, negative, mixed, neutral, or unclear, using the target comment, title, and available parent contact - this is on Elephant-1.
+2. Under final rule, ownership/use counted as positive unless criticism was expressed.
+
+How the work was shared between GPUs
+1. Spark 1 handled main brand matching job. Spark 2 handled sentiment receiving newly accepted matches as the first Spark progressed
+2. Sentiment on spark 2 can catch up faster than brand matching, leaving spare capacity on spark 2
+3. Assigned spark 2 additional brand matching job, using same frozen inference code and model setup as Spark 1
+4. Spark 2 alternated between brand processing and sentiment catch up
+5. Spark 2 was available later in the process
+     a. spark 1: 678,790 pairs
+     b. spark 2: 60,000 pairs, plus all sentiment processing
+
+| Stage | Recorded elapsed time |
+|---|---:|
+| Initial 902,653-comment identification pass | **92 hours 38 minutes** |
+| Final brand-matching run, led by Spark 5 with Spark 6 assistance | **128 hours 51 minutes** |
+| Spark 6 sentiment run, overlapping brand processing | **58 hours 34 minutes** |
+| First identification result to final sentiment result | **12 days 3 hours 14 minutes** |
+
+
+
+**The why behind this project
+**
+
+Choosing baby products can be overwhelming. Where does one begin? You can look through lists of "best products", but it's often unclear whose experiences support their recommendations. 
+
+This project aims to learn from parents who have already gone through this process and tried these products. By identifying the products they discuss and eventually analyzing their sentiment, the goal is to get ranking of common praise, and eventually provide another data point for new parents to consider.
+
+This analysis looks at 60 baby product categories, showing which brands within the categories parents discuss positively and negatively about. 
+
+
+The pipeline:
+1. First identified brands within a supplied category
+2. Then classified sentiment toward each accepted brand/category match
 
 **Start with [the Excel workbook](results/Elephant_Final_Results.xlsx)** for charts, category totals, filterable brand comparisons, score coverage, and quality notes.
 
