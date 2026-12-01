@@ -67,47 +67,52 @@ This project aims to learn from parents who have already gone through this proce
 
 ## Results
 
-Keep the main totals and five-label sentiment table here.
+The analysis covers **60 baby-product categories**, with **123,908 brand/category matches across 90,682 unique comments**. One comment can mention multiple brands or categories.
 
-Link to:
-- Excel workbook
-- Aggregate CSV/JSON
-- Data dictionary
+| Sentiment | Matches |
+|---|---:|
+| Positive | 86,371 |
+| Negative | 17,131 |
+| Mixed | 2,564 |
+| Neutral | 17,185 |
+| Unclear | 657 |
+
 
 ## How to interpret the scores
 
-Define each metric separately:
-- Positive and negative comment counts
-- Archived Reddit scores
-- Positive and negative points
-- Sentiment balance
-- Normalized sentiment balance
-- Positive sentiment percentage
 
-Explain that popularity, sentiment proportion, and sample size
-are different measures.
+- **Positive/negative points:** comment count + the archived Reddit scores (upvotes − downvotes) within that sentiment
+- **Normalized balance:** (positive points − negative points) ÷ (positive points + negative points), expressed as a percentage
+- **Weighted positive sentiment % = positive points ÷ (positive points + negative points) × 100
+  
+
+Mixed, neutral, and unclear comments are not include from these calculations. 
+Ownership/use counted as positive unless criticism was expressed.
+
 
 ## Validation and limitations
 
-Summarize:
-- Completeness and duplicate checks
-- Contextual audits and observed errors
-- Incomplete catalog coverage
-- Small samples and popularity effects
-- Audits are not representative accuracy estimates
-- Discussion sentiment is not product-quality testing
+Subreddit was heavily skewed toward US based products. Popularity of an item on this subreddit does not guarantee good quality. 
 
-Link to detailed verification records.
+Final checks verified complete processing, unique result keys, matching totals, and consistent imports between both systems. Spot checks also showed some classification errors and missed brands.
+
+Audits were targeted, not representative accuracy estimates. 
+
+These results summarize Reddit discussion on one subreddit - not verified purchases or product-quality tests.
+
 
 ## Repository layout
 
-One directory tree with short descriptions.
+- `results/` — Excel workbook and aggregate CSV/JSON results
+- `pipeline/` — Brand matching, sentiment classification, job scheduling, and reporting code
+- `catalog/` — Frozen category and brand catalog
+- `provenance/` — Deployment history and verification records
+- `DATA_DICTIONARY.md` — Field definitions and measurement units
 
+  
 ## Reproducibility and data handling
 
-Explain:
-- What code and aggregates are included
-- What dependencies/private inputs are needed
-- Raw comments and individual records remain on the servers
-- Published files are snapshots and do not update automatically
+This repository includes processing code, configuration, and aggregate results. Raw comments, individual predictions, databases, credentials, and model weights are excluded.
+
+Reproducing inference requires the original data, model weights, and compatible runtime dependencies. 
   
