@@ -67,9 +67,9 @@ This project aims to learn from parents who have already gone through this proce
 
 ## Results
 
-## Sentiment toward the five most-discussed brands
+### Sentiment toward the five most-discussed brands
 
-For each category, the five brands below were selected by **positive + negative comment count**, then sorted by **weighted positive sentiment**.
+For each category, the five brands below were selected by **positive + negative comment count** first, then sorted by **weighted positive sentiment**.
 
 Weighted positive sentiment is the share of positive points, where points include **comment count + archived Reddit score**. It is not the percentage of positive comments.
 
@@ -122,9 +122,6 @@ Weighted positive sentiment is the share of positive points, where points includ
 | Spectra | 83.76% | 718 | 111 |
 | Momcozy | 73.89% | 397 | 75 |
 | Elvie | 68.98% | 119 | 39 |
-
-*Ownership/use counted as positive unless criticism was expressed. Mixed, neutral, and unclear comments are excluded. These are model-assigned brand/category results, not independently verified product recommendations.*
-
 
 The analysis covers **60 baby-product categories**, with **123,908 brand/category matches across 90,682 unique comments**. One comment can mention multiple brands or categories.
 
