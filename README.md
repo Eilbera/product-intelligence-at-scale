@@ -1,4 +1,9 @@
-# Elephant & Astra: baby-product brand and sentiment results
+# Product Intelligence at Scale
+
+** Elephant-1 decision model on two local NVIDIA DGX Sparks systems to identify baby-products and classify sentiments from 2.8M r/NewParents comments. 
+**
+
+Final analysis covers 60 product categories, with 124k accepted brand/category matches across 91k unique comments. 
 
 Dataset and retrieval 
 1. Started with 2,778,559 comments from r/NewParents - the date range is from July 2023 - November 2026
