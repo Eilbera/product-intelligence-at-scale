@@ -10,7 +10,7 @@ Final analysis covers 60 product categories, with 124k accepted brand/category m
 
 Choosing baby products can be overwhelming. Where does one begin? You can look through lists of "best products", but it's often unclear whose experiences support their recommendations. 
 
-This project aims to learn from parents who have already gone through this process and tried these products. By identifying the products they discuss and eventually analyzing their sentiment, the goal is to get ranking of common praise, and eventually provide another data point for new parents to consider.
+This project aims to learn from parents who have already gone through this process and tried these products. By identifying the product brands that they discuss and eventually analyzing their sentiment, it provides another data point to help new parents make purchasing decisions. 
 
 ## How the pipeline works
 
