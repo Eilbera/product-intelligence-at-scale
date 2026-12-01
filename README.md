@@ -1,6 +1,6 @@
 # Product Intelligence at Scale
 
-Elephant-1 decision model on two local NVIDIA DGX Sparks systems to identify baby-products and classify sentiments from 2.8M r/NewParents comments. 
+Elephant-1 decision model on two local NVIDIA DGX Sparks systems, to identify baby-products brands and classify sentiment from 2.8M r/NewParents comments. 
 
 
 Final analysis covers 60 product categories, with 124k accepted brand/category matches across 91k unique comments. 
@@ -16,7 +16,7 @@ This project aims to learn from parents who have already gone through this proce
 
 ### Dataset and retrieval 
 1. Started with 2,778,559 comments from r/NewParents - the date range is from July 2023 - November 2026
-2. 2,761,277 comments were eligible after excluding removed/empty content
+2. 2,761,377 comments were eligible after excluding removed/empty content
 3. Used text-based matching and semantic search in python with BAAI/bge-base-en-v1.5 embeddings to find potential discussion across 68 product types
 4. After text based matching and semantic search - left with 902,653 unique comments
 - these were potential product matches and not yet confirmed product mentions.
@@ -36,7 +36,7 @@ This project aims to learn from parents who have already gone through this proce
    
 ### Sentiment classification 
 1. A second DGX Spark classified sentiment towards each accepted brand/category match as positive, negative, mixed, neutral, or unclear
-2. Classification used target comment, title, and available parent contact - this is on Elephant-1.
+2. Classification used target comment, title, and available parent context - this is on Elephant-1.
 3. Under final rule, ownership/use counted as positive unless criticism was expressed.
 
 ## Running across two DGX Spark systems
@@ -83,7 +83,7 @@ The analysis covers **60 baby-product categories**, with **123,908 brand/categor
 
 - **Positive/negative points:** comment count + the archived Reddit scores (upvotes − downvotes) within that sentiment
 - **Normalized balance:** (positive points − negative points) ÷ (positive points + negative points), expressed as a percentage
-- **Weighted positive sentiment % = positive points ÷ (positive points + negative points) × 100
+- **Weighted positive sentiment:** positive points ÷ (positive points + negative points) × 100
   
 
 Mixed, neutral, and unclear comments are not include from these calculations. 
