@@ -57,8 +57,8 @@ This project aims to learn from parents who have already gone through this proce
 |---|---:|
 | Text-based and semantic search across 2,778,559 comments, reusing saved BGE embeddings | **3 minutes 24 seconds** |
 | Initial 902,653-comment identification pass | **92 hours 38 minutes** |
-| Final brand-matching run, led by Spark 5 with Spark 6 assistance | **128 hours 51 minutes** |
-| Spark 6 sentiment run, overlapping brand processing | **58 hours 34 minutes** |
+| Final brand-matching run, led by Spark 1 with Spark 2 assistance | **128 hours 51 minutes** |
+| Spark 2 sentiment run, overlapping brand processing | **58 hours 34 minutes** |
 | First identification result to final sentiment result | **12 days 3 hours 14 minutes** |
 
 **Timing notes:**
@@ -66,6 +66,65 @@ This project aims to learn from parents who have already gone through this proce
 - Brand matching and sentiment processing overlapped, so their durations should not be added together.
 
 ## Results
+
+## Sentiment toward the five most-discussed brands
+
+For each category, the five brands below were selected by **positive + negative comment count**, then sorted by **weighted positive sentiment**.
+
+Weighted positive sentiment is the share of positive points, where points include **comment count + archived Reddit score**. It is not the percentage of positive comments.
+
+### Strollers
+
+| Brand | Weighted positive sentiment | Positive comments | Negative comments |
+|---|---:|---:|---:|
+| Chicco | 94.71% | 646 | 61 |
+| Bugaboo | 93.24% | 437 | 44 |
+| Graco | 89.18% | 837 | 134 |
+| Nuna | 85.59% | 834 | 139 |
+| UPPAbaby | 82.24% | 2,036 | 499 |
+
+### Infant / convertible car seats
+
+| Brand | Weighted positive sentiment | Positive comments | Negative comments |
+|---|---:|---:|---:|
+| Chicco | 93.12% | 649 | 42 |
+| Graco | 91.96% | 1,399 | 152 |
+| Nuna | 85.15% | 743 | 115 |
+| UPPAbaby | 84.83% | 341 | 83 |
+| Evenflo | 84.58% | 738 | 146 |
+
+### Cribs
+
+| Brand | Weighted positive sentiment | Positive comments | Negative comments |
+|---|---:|---:|---:|
+| IKEA | 95.14% | 196 | 11 |
+| Newton Baby | 90.22% | 248 | 11 |
+| Babyletto | 89.93% | 103 | 15 |
+| Nestig | 87.36% | 90 | 15 |
+| Graco | 82.82% | 129 | 25 |
+
+### Bassinets
+
+| Brand | Weighted positive sentiment | Positive comments | Negative comments |
+|---|---:|---:|---:|
+| UPPAbaby | 90.65% | 612 | 74 |
+| Graco | 90.30% | 328 | 51 |
+| Nuna | 88.50% | 125 | 22 |
+| 4moms | 83.08% | 541 | 124 |
+| Happiest Baby | 76.27% | 1,060 | 262 |
+
+### Breast pumps
+
+| Brand | Weighted positive sentiment | Positive comments | Negative comments |
+|---|---:|---:|---:|
+| Medela | 88.32% | 346 | 51 |
+| Haakaa | 85.23% | 415 | 67 |
+| Spectra | 83.76% | 718 | 111 |
+| Momcozy | 73.89% | 397 | 75 |
+| Elvie | 68.98% | 119 | 39 |
+
+*Ownership/use counted as positive unless criticism was expressed. Mixed, neutral, and unclear comments are excluded. These are model-assigned brand/category results, not independently verified product recommendations.*
+
 
 The analysis covers **60 baby-product categories**, with **123,908 brand/category matches across 90,682 unique comments**. One comment can mention multiple brands or categories.
 
