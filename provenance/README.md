@@ -7,7 +7,7 @@ The original machines were internally named Spark5 (primary brand inference) and
 - `verification.json`: final aggregate reconciliation and audit evidence.
 - `artifact_manifest.json`: original server hashes and published hashes for code, catalog and deployment artifacts. Paths point to the reorganized publication files; original publication paths are retained for traceability.
 
-The original server manifests refer to private inputs that are intentionally absent. They describe the deployed files, not the new publication folder layout. Root `SHA256SUMS` verifies the files actually published here.
+The original server manifests refer to private inputs that are intentionally absent. They describe the deployed files, not the new publication folder layout.
 
 One literal historical pilot comment ID was removed from the sentiment worker publication copy. This disables selection of that specific pilot example without changing production full-mode logic. Its original and published hashes are recorded separately. All other moved code files retain their bytes.
 
